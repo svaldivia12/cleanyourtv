@@ -15,8 +15,8 @@ ordinary app.
 |---|---|
 | **Each paired speaker or headphones** | Shows Connected or Not connected. OK connects or disconnects it; the row says Working... until Android reports the change. A speaker that is switched off stays Not connected. |
 
-The panel's header says whether Bluetooth is on, and its line under it says what OK does. With Bluetooth off it says
-so and sends you to the TV's settings instead of listing devices.
+The panel's header says whether Bluetooth is on. With Bluetooth off it says so and sends you to the TV's settings
+instead of listing devices; with no paired speaker it says that instead of showing an empty list.
 
 Android's public API has neither call, so the add-on uses the audio profile's own connect and disconnect, which a
 normal app may call with the Nearby devices permission (BLUETOOTH_ADMIN up to Android 11). It acts on classic Bluetooth audio (A2DP) only. On the

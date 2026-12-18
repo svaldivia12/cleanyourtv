@@ -185,7 +185,8 @@ public class MainActivity extends Activity {
             rows.addView(row, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT,
                     LinearLayout.LayoutParams.WRAP_CONTENT));
         }
-        showNote(rows.getChildCount() == 0 ? R.string.no_devices : R.string.hint);
+        // The note is for what the rows cannot say: no devices, or a change Android refused.
+        showNote(rows.getChildCount() == 0 ? R.string.no_devices : 0);
         if (rows.getChildCount() > 0) rows.getChildAt(Math.min(focus, rows.getChildCount() - 1)).requestFocus();
     }
 
