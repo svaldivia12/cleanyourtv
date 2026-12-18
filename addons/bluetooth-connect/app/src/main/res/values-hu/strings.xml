@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bluetooth csatlakoztatás</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth kikapcsolva</string>
+    <string name="state_turning_on">Bluetooth bekapcsolása</string>
+    <string name="state_turning_off">Bluetooth kikapcsolása</string>
+    <string name="state_no_adapter">Ezen a TV-n nincs Bluetooth</string>
+    <string name="need_permission">Engedélyezze a közeli eszközök hozzáférését a párosított hangszórók listázásához.</string>
+
+    <string name="no_devices">Nincsenek párosított hangszórók. Először párosítson egyet a TV Bluetooth-beállításaiban.</string>
+    <string name="turn_on_hint">Kapcsolja be a Bluetooth-t a TV beállításaiban a párosított hangszórók megjelenítéséhez.</string>
+    <string name="pair">Tartozék párosítása</string>
+    <string name="connected">Csatlakoztatva</string>
+    <string name="not_connected">Nincs csatlakoztatva</string>
+    <string name="working">Folyamatban…</string>
+    <string name="connect">Csatlakoztatás</string>
+    <string name="disconnect">Leválasztás</string>
+    <string name="refused">Az Android elutasította. Használja a TV Bluetooth-beállításait.</string>
+</resources>

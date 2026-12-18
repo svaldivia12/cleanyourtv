@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pripojenie Bluetooth</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth je vypnuté</string>
+    <string name="state_turning_on">Zapína sa Bluetooth</string>
+    <string name="state_turning_off">Vypína sa Bluetooth</string>
+    <string name="state_no_adapter">Tento televízor nemá Bluetooth</string>
+    <string name="need_permission">Povoľte prístup k okolitým zariadeniam, aby sa zobrazili spárované reproduktory.</string>
+
+    <string name="no_devices">Žiadne spárované reproduktory. Najprv jeden spárujte v nastaveniach Bluetooth v televízore.</string>
+    <string name="turn_on_hint">Zapnite Bluetooth v nastaveniach televízora, aby ste videli spárované reproduktory.</string>
+    <string name="pair">Spárovať príslušenstvo</string>
+    <string name="connected">Pripojené</string>
+    <string name="not_connected">Nepripojené</string>
+    <string name="working">Pracujem…</string>
+    <string name="connect">Pripojiť</string>
+    <string name="disconnect">Odpojiť</string>
+    <string name="refused">Android to odmietol. Použite nastavenia Bluetooth v televízore.</string>
+</resources>

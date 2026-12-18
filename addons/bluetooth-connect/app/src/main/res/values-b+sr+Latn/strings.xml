@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Povezivanje Bluetootha</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth je isključen</string>
+    <string name="state_turning_on">Uključivanje Bluetootha</string>
+    <string name="state_turning_off">Isključivanje Bluetootha</string>
+    <string name="state_no_adapter">Ovaj televizor nema Bluetooth</string>
+    <string name="need_permission">Dozvolite pristup obližnjim uređajima da bi se prikazali upareni zvučnici.</string>
+
+    <string name="no_devices">Nema uparenih zvučnika. Prvo uparite jedan u Bluetooth podešavanjima televizora.</string>
+    <string name="turn_on_hint">Uključite Bluetooth u podešavanjima televizora da biste videli uparene zvučnike.</string>
+    <string name="pair">Upari dodatak</string>
+    <string name="connected">Povezano</string>
+    <string name="not_connected">Nije povezano</string>
+    <string name="working">Radim…</string>
+    <string name="connect">Poveži</string>
+    <string name="disconnect">Prekini vezu</string>
+    <string name="refused">Android je odbio. Koristite Bluetooth podešavanja televizora.</string>
+</resources>

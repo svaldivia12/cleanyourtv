@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sambung Bluetooth</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth mati</string>
+    <string name="state_turning_on">Menyalakan Bluetooth</string>
+    <string name="state_turning_off">Mematikan Bluetooth</string>
+    <string name="state_no_adapter">TV ini tidak memiliki Bluetooth</string>
+    <string name="need_permission">Izinkan akses perangkat di sekitar untuk menampilkan speaker yang dipasangkan.</string>
+
+    <string name="no_devices">Belum ada speaker yang dipasangkan. Pasangkan satu dulu di setelan Bluetooth TV.</string>
+    <string name="turn_on_hint">Nyalakan Bluetooth di setelan TV untuk melihat speaker yang dipasangkan.</string>
+    <string name="pair">Pasangkan aksesori</string>
+    <string name="connected">Terhubung</string>
+    <string name="not_connected">Tidak terhubung</string>
+    <string name="working">Memproses…</string>
+    <string name="connect">Sambungkan</string>
+    <string name="disconnect">Putuskan</string>
+    <string name="refused">Android menolak. Gunakan setelan Bluetooth TV.</string>
+</resources>

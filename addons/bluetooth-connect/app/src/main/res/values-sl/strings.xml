@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Povezava Bluetooth</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth je izklopljen</string>
+    <string name="state_turning_on">Vklapljanje Bluetootha</string>
+    <string name="state_turning_off">Izključevanje Bluetootha</string>
+    <string name="state_no_adapter">Ta televizor nima Bluetootha</string>
+    <string name="need_permission">Dovolite dostop do naprav v bližini za prikaz seznama seznanjenih zvočnikov.</string>
+
+    <string name="no_devices">Ni seznanjenih zvočnikov. Najprej enega seznanite v nastavitvah Bluetooth v televizorju.</string>
+    <string name="turn_on_hint">Vklopite Bluetooth v nastavitvah televizorja, da boste videli seznanjene zvočnike.</string>
+    <string name="pair">Seznani dodatno opremo</string>
+    <string name="connected">Povezano</string>
+    <string name="not_connected">Ni povezano</string>
+    <string name="working">Obdelujem…</string>
+    <string name="connect">Poveži</string>
+    <string name="disconnect">Prekini</string>
+    <string name="refused">Android je zavrnil. Uporabite nastavitve Bluetooth v televizorju.</string>
+</resources>

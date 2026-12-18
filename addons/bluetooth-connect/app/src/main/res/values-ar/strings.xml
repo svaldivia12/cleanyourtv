@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">توصيل البلوتوث</string>
+
+    <string name="state_on">بلوتوث</string>
+    <string name="state_off">البلوتوث متوقف</string>
+    <string name="state_turning_on">جارٍ تشغيل البلوتوث</string>
+    <string name="state_turning_off">جارٍ إيقاف البلوتوث</string>
+    <string name="state_no_adapter">هذا التلفاز لا يحتوي على بلوتوث</string>
+    <string name="need_permission">اسمح بالوصول إلى الأجهزة القريبة لعرض مكبرات الصوت المقترنة.</string>
+
+    <string name="no_devices">لا توجد مكبرات صوت مقترنة. اقترن بواحد من إعدادات البلوتوث في التلفاز أولًا.</string>
+    <string name="turn_on_hint">شغّل البلوتوث من إعدادات التلفاز لعرض مكبرات الصوت المقترنة.</string>
+    <string name="pair">اقتران ملحق</string>
+    <string name="connected">متصل</string>
+    <string name="not_connected">غير متصل</string>
+    <string name="working">جارٍ العمل…</string>
+    <string name="connect">اتصال</string>
+    <string name="disconnect">قطع الاتصال</string>
+    <string name="refused">رفض Android. استخدم إعدادات البلوتوث في التلفاز.</string>
+</resources>

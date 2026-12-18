@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Connessione Bluetooth</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth disattivato</string>
+    <string name="state_turning_on">Attivazione del Bluetooth</string>
+    <string name="state_turning_off">Disattivazione del Bluetooth</string>
+    <string name="state_no_adapter">Questa TV non ha il Bluetooth</string>
+    <string name="need_permission">Consenti l’accesso ai dispositivi vicini per elencare gli altoparlanti associati.</string>
+
+    <string name="no_devices">Nessun altoparlante associato. Associalo prima nelle impostazioni Bluetooth della TV.</string>
+    <string name="turn_on_hint">Attiva il Bluetooth nelle impostazioni della TV per vedere gli altoparlanti associati.</string>
+    <string name="pair">Associa un accessorio</string>
+    <string name="connected">Connesso</string>
+    <string name="not_connected">Non connesso</string>
+    <string name="working">In corso…</string>
+    <string name="connect">Connetti</string>
+    <string name="disconnect">Disconnetti</string>
+    <string name="refused">Android ha rifiutato. Usa le impostazioni Bluetooth della TV.</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bluetooth 接続</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth オフ</string>
+    <string name="state_turning_on">Bluetooth をオンにしています</string>
+    <string name="state_turning_off">Bluetooth をオフにしています</string>
+    <string name="state_no_adapter">この TV には Bluetooth がありません</string>
+    <string name="need_permission">ペアリング済みのスピーカーを表示するため、付近のデバイスへのアクセスを許可してください。</string>
+
+    <string name="no_devices">ペアリング済みのスピーカーがありません。先に TV の Bluetooth 設定でペアリングしてください。</string>
+    <string name="turn_on_hint">ペアリング済みのスピーカーを表示するには、TV の設定で Bluetooth をオンにしてください。</string>
+    <string name="pair">アクセサリをペアリング</string>
+    <string name="connected">接続済み</string>
+    <string name="not_connected">未接続</string>
+    <string name="working">処理中…</string>
+    <string name="connect">接続</string>
+    <string name="disconnect">切断</string>
+    <string name="refused">Android が拒否しました。TV の Bluetooth 設定を使ってください。</string>
+</resources>

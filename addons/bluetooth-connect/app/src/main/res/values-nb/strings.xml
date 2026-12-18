@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bluetooth-tilkobling</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth er av</string>
+    <string name="state_turning_on">Slår på Bluetooth</string>
+    <string name="state_turning_off">Slår av Bluetooth</string>
+    <string name="state_no_adapter">Denne TV-en har ikke Bluetooth</string>
+    <string name="need_permission">Tillat tilgang til enheter i nærheten for å vise de sammenkoblede høyttalerne.</string>
+
+    <string name="no_devices">Ingen sammenkoblede høyttalere. Koble til en i TV-ens Bluetooth-innstillinger først.</string>
+    <string name="turn_on_hint">Slå på Bluetooth i TV-ens innstillinger for å se de sammenkoblede høyttalerne.</string>
+    <string name="pair">Koble til tilbehør</string>
+    <string name="connected">Tilkoblet</string>
+    <string name="not_connected">Ikke tilkoblet</string>
+    <string name="working">Jobber…</string>
+    <string name="connect">Koble til</string>
+    <string name="disconnect">Koble fra</string>
+    <string name="refused">Android avslo. Bruk TV-ens Bluetooth-innstillinger.</string>
+</resources>

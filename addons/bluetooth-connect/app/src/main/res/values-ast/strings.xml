@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coneutar Bluetooth</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth desactiváu</string>
+    <string name="state_turning_on">Activando Bluetooth</string>
+    <string name="state_turning_off">Desactivando Bluetooth</string>
+    <string name="state_no_adapter">Esta TV nun tien Bluetooth</string>
+    <string name="need_permission">Permite l\'accesu a los preseos cercanos pa llistar los altavoces venceyaos.</string>
+
+    <string name="no_devices">Nun hai altavoces venceyaos. Venceya unu nos axustes de Bluetooth de la TV primero.</string>
+    <string name="turn_on_hint">Activa Bluetooth nos axustes de la TV pa ver los altavoces venceyaos.</string>
+    <string name="pair">Venceyar accesoriu</string>
+    <string name="connected">Coneutáu</string>
+    <string name="not_connected">Nun ta coneutáu</string>
+    <string name="working">Trabayando…</string>
+    <string name="connect">Coneutar</string>
+    <string name="disconnect">Desconeutar</string>
+    <string name="refused">Android refugólo. Usa los axustes de Bluetooth de la TV.</string>
+</resources>

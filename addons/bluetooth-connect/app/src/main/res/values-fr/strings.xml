@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Connexion Bluetooth</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth désactivé</string>
+    <string name="state_turning_on">Activation du Bluetooth</string>
+    <string name="state_turning_off">Désactivation du Bluetooth</string>
+    <string name="state_no_adapter">Cette TV n\'a pas le Bluetooth</string>
+    <string name="need_permission">Autorisez l\'accès aux appareils à proximité pour lister les enceintes appairées.</string>
+
+    <string name="no_devices">Aucune enceinte appairée. Appairez-en une d\'abord dans les réglages Bluetooth de la TV.</string>
+    <string name="turn_on_hint">Activez le Bluetooth dans les réglages de la TV pour voir les enceintes appairées.</string>
+    <string name="pair">Appairer un accessoire</string>
+    <string name="connected">Connecté</string>
+    <string name="not_connected">Non connecté</string>
+    <string name="working">En cours…</string>
+    <string name="connect">Connecter</string>
+    <string name="disconnect">Déconnecter</string>
+    <string name="refused">Android a refusé. Utilisez les réglages Bluetooth de la TV.</string>
+</resources>

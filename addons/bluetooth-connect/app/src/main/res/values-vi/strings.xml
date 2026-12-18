@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kết nối Bluetooth</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth đã tắt</string>
+    <string name="state_turning_on">Đang bật Bluetooth</string>
+    <string name="state_turning_off">Đang tắt Bluetooth</string>
+    <string name="state_no_adapter">TV này không có Bluetooth</string>
+    <string name="need_permission">Cho phép truy cập thiết bị lân cận để liệt kê loa đã ghép đôi.</string>
+
+    <string name="no_devices">Chưa có loa ghép đôi. Hãy ghép đôi một loa trong cài đặt Bluetooth của TV trước.</string>
+    <string name="turn_on_hint">Bật Bluetooth trong cài đặt của TV để xem loa đã ghép đôi.</string>
+    <string name="pair">Ghép đôi phụ kiện</string>
+    <string name="connected">Đã kết nối</string>
+    <string name="not_connected">Chưa kết nối</string>
+    <string name="working">Đang xử lý…</string>
+    <string name="connect">Kết nối</string>
+    <string name="disconnect">Ngắt kết nối</string>
+    <string name="refused">Android đã từ chối. Hãy dùng cài đặt Bluetooth của TV.</string>
+</resources>

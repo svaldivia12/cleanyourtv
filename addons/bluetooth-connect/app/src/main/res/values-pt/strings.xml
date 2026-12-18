@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Conectar Bluetooth</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth desligado</string>
+    <string name="state_turning_on">Ligando o Bluetooth</string>
+    <string name="state_turning_off">Desligando o Bluetooth</string>
+    <string name="state_no_adapter">Esta TV não tem Bluetooth</string>
+    <string name="need_permission">Permita o acesso a dispositivos próximos para listar as caixas de som pareadas.</string>
+
+    <string name="no_devices">Nenhuma caixa de som pareada. Pareie uma primeiro nos ajustes de Bluetooth da TV.</string>
+    <string name="turn_on_hint">Ligue o Bluetooth nos ajustes da TV para ver as caixas de som pareadas.</string>
+    <string name="pair">Parear acessório</string>
+    <string name="connected">Conectado</string>
+    <string name="not_connected">Não conectado</string>
+    <string name="working">Processando…</string>
+    <string name="connect">Conectar</string>
+    <string name="disconnect">Desconectar</string>
+    <string name="refused">O Android recusou. Use os ajustes de Bluetooth da TV.</string>
+</resources>

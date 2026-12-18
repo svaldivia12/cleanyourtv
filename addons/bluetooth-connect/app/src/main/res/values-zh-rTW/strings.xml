@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">藍牙連線</string>
+
+    <string name="state_on">藍牙</string>
+    <string name="state_off">藍牙已關閉</string>
+    <string name="state_turning_on">正在開啟藍牙</string>
+    <string name="state_turning_off">正在關閉藍牙</string>
+    <string name="state_no_adapter">這台電視沒有藍牙</string>
+    <string name="need_permission">允許存取鄰近裝置，以列出已配對的喇叭。</string>
+
+    <string name="no_devices">沒有已配對的喇叭。請先在電視的藍牙設定中配對。</string>
+    <string name="turn_on_hint">在電視設定中開啟藍牙，即可看到已配對的喇叭。</string>
+    <string name="pair">配對配件</string>
+    <string name="connected">已連線</string>
+    <string name="not_connected">未連線</string>
+    <string name="working">正在處理…</string>
+    <string name="connect">連線</string>
+    <string name="disconnect">中斷連線</string>
+    <string name="refused">Android 拒絕了請求。請使用電視的藍牙設定。</string>
+</resources>

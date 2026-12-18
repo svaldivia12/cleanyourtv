@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bluetooth verbinden</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth uit</string>
+    <string name="state_turning_on">Bluetooth wordt ingeschakeld</string>
+    <string name="state_turning_off">Bluetooth wordt uitgeschakeld</string>
+    <string name="state_no_adapter">Deze tv heeft geen Bluetooth</string>
+    <string name="need_permission">Geef toegang tot apparaten in de buurt om de gekoppelde luidsprekers te tonen.</string>
+
+    <string name="no_devices">Geen gekoppelde luidsprekers. Koppel er eerst een in de Bluetooth-instellingen van de tv.</string>
+    <string name="turn_on_hint">Schakel Bluetooth in via de instellingen van de tv om de gekoppelde luidsprekers te zien.</string>
+    <string name="pair">Accessoire koppelen</string>
+    <string name="connected">Verbonden</string>
+    <string name="not_connected">Niet verbonden</string>
+    <string name="working">Bezig…</string>
+    <string name="connect">Verbinden</string>
+    <string name="disconnect">Verbreken</string>
+    <string name="refused">Android weigerde. Gebruik de Bluetooth-instellingen van de tv.</string>
+</resources>

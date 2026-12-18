@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bluetooth-anslutning</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth av</string>
+    <string name="state_turning_on">Slår på Bluetooth</string>
+    <string name="state_turning_off">Stänger av Bluetooth</string>
+    <string name="state_no_adapter">Den här TV:n har ingen Bluetooth</string>
+    <string name="need_permission">Tillåt åtkomst till enheter i närheten för att visa de parade högtalarna.</string>
+
+    <string name="no_devices">Inga parade högtalare. Para först en i TV:ns Bluetooth-inställningar.</string>
+    <string name="turn_on_hint">Slå på Bluetooth i TV:ns inställningar för att se de parade högtalarna.</string>
+    <string name="pair">Para tillbehör</string>
+    <string name="connected">Ansluten</string>
+    <string name="not_connected">Inte ansluten</string>
+    <string name="working">Arbetar…</string>
+    <string name="connect">Anslut</string>
+    <string name="disconnect">Koppla från</string>
+    <string name="refused">Android nekade. Använd TV:ns Bluetooth-inställningar.</string>
+</resources>

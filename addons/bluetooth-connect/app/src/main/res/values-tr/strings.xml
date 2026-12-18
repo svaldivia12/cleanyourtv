@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bluetooth Bağlantısı</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth kapalı</string>
+    <string name="state_turning_on">Bluetooth açılıyor</string>
+    <string name="state_turning_off">Bluetooth kapatılıyor</string>
+    <string name="state_no_adapter">Bu TV’de Bluetooth yok</string>
+    <string name="need_permission">Eşleştirilmiş hoparlörleri listelemek için yakındaki cihazlara erişime izin verin.</string>
+
+    <string name="no_devices">Eşleştirilmiş hoparlör yok. Önce TV’nin Bluetooth ayarlarından birini eşleştirin.</string>
+    <string name="turn_on_hint">Eşleştirilmiş hoparlörleri görmek için TV’nin ayarlarından Bluetooth’u açın.</string>
+    <string name="pair">Aksesuar eşleştir</string>
+    <string name="connected">Bağlı</string>
+    <string name="not_connected">Bağlı değil</string>
+    <string name="working">İşleniyor…</string>
+    <string name="connect">Bağlan</string>
+    <string name="disconnect">Bağlantıyı kes</string>
+    <string name="refused">Android reddetti. TV’nin Bluetooth ayarlarını kullanın.</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- European Portuguese: only the strings that differ from values-pt, which is Brazilian Portuguese.
+     Everything not listed here falls back to values-pt. -->
+<resources>
+    <string name="app_name">Ligar Bluetooth</string>
+
+    <string name="state_off">Bluetooth desativado</string>
+    <string name="state_turning_on">A ativar o Bluetooth</string>
+    <string name="state_turning_off">A desativar o Bluetooth</string>
+    <string name="state_no_adapter">Este televisor não tem Bluetooth</string>
+    <string name="need_permission">Permita o acesso a dispositivos próximos para listar as colunas emparelhadas.</string>
+
+    <string name="no_devices">Não há colunas emparelhadas. Emparelhe uma primeiro nas definições de Bluetooth do televisor.</string>
+    <string name="turn_on_hint">Ative o Bluetooth nas definições do televisor para ver as colunas emparelhadas.</string>
+    <string name="pair">Emparelhar acessório</string>
+    <string name="not_connected">Não ligado</string>
+    <string name="working">A processar…</string>
+    <string name="connect">Ligar</string>
+    <string name="disconnect">Desligar</string>
+    <string name="refused">O Android recusou. Utilize as definições de Bluetooth do televisor.</string>
+</resources>

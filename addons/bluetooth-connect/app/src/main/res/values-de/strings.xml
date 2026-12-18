@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bluetooth verbinden</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth aus</string>
+    <string name="state_turning_on">Bluetooth wird eingeschaltet</string>
+    <string name="state_turning_off">Bluetooth wird ausgeschaltet</string>
+    <string name="state_no_adapter">Dieser Fernseher hat kein Bluetooth</string>
+    <string name="need_permission">Erlaube den Zugriff auf Geräte in der Nähe, um die gekoppelten Lautsprecher aufzulisten.</string>
+
+    <string name="no_devices">Keine gekoppelten Lautsprecher. Kopple zuerst einen in den Bluetooth-Einstellungen des Fernsehers.</string>
+    <string name="turn_on_hint">Schalte Bluetooth in den Einstellungen des Fernsehers ein, um die gekoppelten Lautsprecher zu sehen.</string>
+    <string name="pair">Zubehör koppeln</string>
+    <string name="connected">Verbunden</string>
+    <string name="not_connected">Nicht verbunden</string>
+    <string name="working">Läuft…</string>
+    <string name="connect">Verbinden</string>
+    <string name="disconnect">Trennen</string>
+    <string name="refused">Android hat es abgelehnt. Nutze die Bluetooth-Einstellungen des Fernsehers.</string>
+</resources>

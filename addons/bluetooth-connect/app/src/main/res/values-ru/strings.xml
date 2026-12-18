@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Подключение Bluetooth</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth выключен</string>
+    <string name="state_turning_on">Включение Bluetooth</string>
+    <string name="state_turning_off">Выключение Bluetooth</string>
+    <string name="state_no_adapter">На этом телевизоре нет Bluetooth</string>
+    <string name="need_permission">Разрешите доступ к устройствам поблизости, чтобы показать сопряжённые динамики.</string>
+
+    <string name="no_devices">Нет сопряжённых динамиков. Сначала сопрягите один в настройках Bluetooth телевизора.</string>
+    <string name="turn_on_hint">Включите Bluetooth в настройках телевизора, чтобы увидеть сопряжённые динамики.</string>
+    <string name="pair">Сопрячь аксессуар</string>
+    <string name="connected">Подключено</string>
+    <string name="not_connected">Не подключено</string>
+    <string name="working">Выполняется…</string>
+    <string name="connect">Подключить</string>
+    <string name="disconnect">Отключить</string>
+    <string name="refused">Android отказал. Используйте настройки Bluetooth телевизора.</string>
+</resources>

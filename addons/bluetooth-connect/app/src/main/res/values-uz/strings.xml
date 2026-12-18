@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bluetooth ulash</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth oʻchiq</string>
+    <string name="state_turning_on">Bluetooth yoqilmoqda</string>
+    <string name="state_turning_off">Bluetooth oʻchirilmoqda</string>
+    <string name="state_no_adapter">Bu televizorda Bluetooth yoʻq</string>
+    <string name="need_permission">Ulangan dinamiklarni koʻrsatish uchun yaqin qurilmalarga ruxsat bering.</string>
+
+    <string name="no_devices">Ulangan dinamiklar yoʻq. Avval televizor Bluetooth sozlamalarida birini ulang.</string>
+    <string name="turn_on_hint">Ulangan dinamiklarni koʻrish uchun televizor sozlamalarida Bluetooth’ni yoqing.</string>
+    <string name="pair">Aksessuar ulash</string>
+    <string name="connected">Ulangan</string>
+    <string name="not_connected">Ulanmagan</string>
+    <string name="working">Bajarilmoqda…</string>
+    <string name="connect">Ulash</string>
+    <string name="disconnect">Uzish</string>
+    <string name="refused">Android rad etdi. Televizor Bluetooth sozlamalaridan foydalaning.</string>
+</resources>

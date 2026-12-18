@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ব্লুটুথ কানেক্ট</string>
+
+    <string name="state_on">ব্লুটুথ</string>
+    <string name="state_off">ব্লুটুথ বন্ধ</string>
+    <string name="state_turning_on">ব্লুটুথ চালু হচ্ছে</string>
+    <string name="state_turning_off">ব্লুটুথ বন্ধ হচ্ছে</string>
+    <string name="state_no_adapter">এই টিভিতে ব্লুটুথ নেই</string>
+    <string name="need_permission">পেয়ার করা স্পিকার দেখাতে কাছাকাছি ডিভাইসের অনুমতি দিন।</string>
+
+    <string name="no_devices">কোনো পেয়ার করা স্পিকার নেই। আগে টিভির ব্লুটুথ সেটিংসে একটি পেয়ার করুন।</string>
+    <string name="turn_on_hint">পেয়ার করা স্পিকার দেখতে টিভির সেটিংসে ব্লুটুথ চালু করুন।</string>
+    <string name="pair">অ্যাকসেসরি পেয়ার করুন</string>
+    <string name="connected">কানেক্টেড</string>
+    <string name="not_connected">কানেক্টেড নয়</string>
+    <string name="working">কাজ চলছে…</string>
+    <string name="connect">কানেক্ট</string>
+    <string name="disconnect">ডিসকানেক্ট</string>
+    <string name="refused">Android অনুমতি দেয়নি। টিভির ব্লুটুথ সেটিংস ব্যবহার করুন।</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bluetooth-forbindelse</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth er slukket</string>
+    <string name="state_turning_on">Tænder Bluetooth</string>
+    <string name="state_turning_off">Slukker Bluetooth</string>
+    <string name="state_no_adapter">Dette TV har ikke Bluetooth</string>
+    <string name="need_permission">Tillad adgang til enheder i nærheden for at vise de parrede højttalere.</string>
+
+    <string name="no_devices">Ingen parrede højttalere. Par en i TV\'ets Bluetooth-indstillinger først.</string>
+    <string name="turn_on_hint">Tænd Bluetooth i TV\'ets indstillinger for at se de parrede højttalere.</string>
+    <string name="pair">Par tilbehør</string>
+    <string name="connected">Tilsluttet</string>
+    <string name="not_connected">Ikke tilsluttet</string>
+    <string name="working">Arbejder…</string>
+    <string name="connect">Tilslut</string>
+    <string name="disconnect">Afbryd</string>
+    <string name="refused">Android afviste det. Brug TV\'ets Bluetooth-indstillinger.</string>
+</resources>

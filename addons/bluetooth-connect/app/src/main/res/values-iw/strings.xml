@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">חיבור Bluetooth</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth כבוי</string>
+    <string name="state_turning_on">מפעיל Bluetooth</string>
+    <string name="state_turning_off">מכבה Bluetooth</string>
+    <string name="state_no_adapter">לטלוויזיה הזו אין Bluetooth</string>
+    <string name="need_permission">אפשרו גישה למכשירים בקרבתכם כדי להציג את הרמקולים המזווגים.</string>
+
+    <string name="no_devices">אין רמקולים מזווגים. זוגו אחד תחילה בהגדרות ה-Bluetooth של הטלוויזיה.</string>
+    <string name="turn_on_hint">הפעילו את ה-Bluetooth בהגדרות הטלוויזיה כדי לראות את הרמקולים המזווגים.</string>
+    <string name="pair">זיווג אביזר</string>
+    <string name="connected">מחובר</string>
+    <string name="not_connected">לא מחובר</string>
+    <string name="working">פועל…</string>
+    <string name="connect">התחברות</string>
+    <string name="disconnect">ניתוק</string>
+    <string name="refused">Android סירב. השתמשו בהגדרות ה-Bluetooth של הטלוויזיה.</string>
+</resources>

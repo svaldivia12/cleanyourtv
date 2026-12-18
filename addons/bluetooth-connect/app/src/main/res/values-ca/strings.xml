@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Connexió Bluetooth</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth desactivat</string>
+    <string name="state_turning_on">Activant el Bluetooth</string>
+    <string name="state_turning_off">Desactivant el Bluetooth</string>
+    <string name="state_no_adapter">Aquest televisor no té Bluetooth</string>
+    <string name="need_permission">Permet l\'accés als dispositius propers per llistar els altaveus aparellats.</string>
+
+    <string name="no_devices">No hi ha altaveus aparellats. Aparella\'n un primer als ajustos de Bluetooth del televisor.</string>
+    <string name="turn_on_hint">Activa el Bluetooth als ajustos del televisor per veure els altaveus aparellats.</string>
+    <string name="pair">Aparella un accessori</string>
+    <string name="connected">Connectat</string>
+    <string name="not_connected">No connectat</string>
+    <string name="working">Treballant…</string>
+    <string name="connect">Connecta</string>
+    <string name="disconnect">Desconnecta</string>
+    <string name="refused">Android ho ha rebutjat. Fes servir els ajustos de Bluetooth del televisor.</string>
+</resources>

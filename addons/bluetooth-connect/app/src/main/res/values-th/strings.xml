@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">เชื่อมต่อบลูทูธ</string>
+
+    <string name="state_on">บลูทูธ</string>
+    <string name="state_off">บลูทูธปิดอยู่</string>
+    <string name="state_turning_on">กำลังเปิดบลูทูธ</string>
+    <string name="state_turning_off">กำลังปิดบลูทูธ</string>
+    <string name="state_no_adapter">ทีวีนี้ไม่มีบลูทูธ</string>
+    <string name="need_permission">อนุญาตการเข้าถึงอุปกรณ์ใกล้เคียงเพื่อแสดงลำโพงที่จับคู่ไว้</string>
+
+    <string name="no_devices">ยังไม่มีลำโพงที่จับคู่ไว้ จับคู่ก่อนได้ในการตั้งค่าบลูทูธของทีวี</string>
+    <string name="turn_on_hint">เปิดบลูทูธในการตั้งค่าของทีวีเพื่อดูลำโพงที่จับคู่ไว้</string>
+    <string name="pair">จับคู่อุปกรณ์เสริม</string>
+    <string name="connected">เชื่อมต่อแล้ว</string>
+    <string name="not_connected">ยังไม่เชื่อมต่อ</string>
+    <string name="working">กำลังทำงาน…</string>
+    <string name="connect">เชื่อมต่อ</string>
+    <string name="disconnect">ตัดการเชื่อมต่อ</string>
+    <string name="refused">Android ปฏิเสธ โปรดใช้การตั้งค่าบลูทูธของทีวี</string>
+</resources>

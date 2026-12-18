@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Підключення Bluetooth</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth вимкнено</string>
+    <string name="state_turning_on">Увімкнення Bluetooth</string>
+    <string name="state_turning_off">Вимкнення Bluetooth</string>
+    <string name="state_no_adapter">На цьому телевізорі немає Bluetooth</string>
+    <string name="need_permission">Дозвольте доступ до пристроїв поблизу, щоб показати спарені динаміки.</string>
+
+    <string name="no_devices">Немає спарених динаміків. Спершу спарте один у налаштуваннях Bluetooth телевізора.</string>
+    <string name="turn_on_hint">Увімкніть Bluetooth у налаштуваннях телевізора, щоб побачити спарені динаміки.</string>
+    <string name="pair">Спарати аксесуар</string>
+    <string name="connected">Під’єднано</string>
+    <string name="not_connected">Не під’єднано</string>
+    <string name="working">Виконується…</string>
+    <string name="connect">Під’єднати</string>
+    <string name="disconnect">Від’єднати</string>
+    <string name="refused">Android відмовив. Скористайтеся налаштуваннями Bluetooth телевізора.</string>
+</resources>

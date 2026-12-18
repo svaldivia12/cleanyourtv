@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bluetooth-yhteys</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth pois käytöstä</string>
+    <string name="state_turning_on">Bluetooth kytkeytymässä päälle</string>
+    <string name="state_turning_off">Bluetooth kytkeytymässä pois</string>
+    <string name="state_no_adapter">Tässä televisiossa ei ole Bluetoothia</string>
+    <string name="need_permission">Salli lähilaitteiden käyttö, jotta pariksi liitetyt kaiuttimet näkyvät.</string>
+
+    <string name="no_devices">Ei pariksi liitettyjä kaiuttimia. Liitä ensin yksi television Bluetooth-asetuksissa.</string>
+    <string name="turn_on_hint">Kytke Bluetooth päälle television asetuksissa, niin pariksi liitetyt kaiuttimet näkyvät.</string>
+    <string name="pair">Liitä lisälaite</string>
+    <string name="connected">Yhdistetty</string>
+    <string name="not_connected">Ei yhdistetty</string>
+    <string name="working">Käsitellään…</string>
+    <string name="connect">Yhdistä</string>
+    <string name="disconnect">Katkaise yhteys</string>
+    <string name="refused">Android kieltäytyi. Käytä television Bluetooth-asetuksia.</string>
+</resources>
