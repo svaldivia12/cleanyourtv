@@ -230,13 +230,9 @@ public class MainActivity extends Activity {
             }
         }
         add(new Row(this, getString(R.string.pair), null, null, this::openPairing));
-        int now = adapterState();
-        if (States.switchable(now)) {
-            add(new Row(this, getString(States.action(now)), null, null, this::flip));
-        }
 
-        boolean on = now == BluetoothAdapter.STATE_ON;
-        showNote(devices > 0 || on ? 0 : now == BluetoothAdapter.STATE_OFF ? R.string.turn_on_hint : 0);
+        boolean on = adapterState() == BluetoothAdapter.STATE_ON;
+        showNote(devices > 0 || on ? 0 : adapterState() == BluetoothAdapter.STATE_OFF ? R.string.turn_on_hint : 0);
         if (rows.getChildCount() > 0) rows.getChildAt(Math.min(focus, rows.getChildCount() - 1)).requestFocus();
     }
 
@@ -263,33 +259,6 @@ public class MainActivity extends Activity {
             pending.remove(device.getAddress());
             refresh();
         }, 12000);
-    }
-
-    /** Turn on / Turn off, exactly as the Bluetooth Toggle add-on does it: an app may switch Bluetooth itself up to
-     *  Android 12L; from Android 13 the switch is refused and the panel says so rather than sending you somewhere
-     *  else - Pair accessory is the row that opens a screen, and it stays the only one. */
-    @SuppressLint("MissingPermission")
-    @SuppressWarnings("deprecation")
-    private void flip() {
-        int now = adapterState();
-        if (!States.settled(now)) return;
-        boolean on = now == BluetoothAdapter.STATE_ON;
-        boolean sent = false;
-        if (States.appsMaySwitch(Build.VERSION.SDK_INT)) {
-            try {
-                sent = on ? adapter.disable() : adapter.enable();
-            } catch (SecurityException notGranted) {
-                sent = false;
-            }
-        }
-        if (!sent) {
-            if (!on && open(new Intent(BluetoothAdapter.ACTION_REQUEST_ENABLE))) return;
-            // show() rebuilds the rows and would clear the note, so the note is set after it.
-            show();
-            showNote(on && !States.appsMaySwitch(Build.VERSION.SDK_INT) ? R.string.settings_only : R.string.not_switched);
-            return;
-        }
-        show();
     }
 
     /** Pair accessory: the TV's own pairing screen, in the order each firmware is likeliest to answer. This add-on
