@@ -56,9 +56,7 @@
     <string name="stats_cpu">CPU %1$d%%</string>
     <string name="stats_memory">内存 %1$.1f / %2$.1f GB</string>
     <string name="stats_memory_mb">内存 %1$d / %2$d MB</string>
-    <string name="stats_storage">存储剩余 %1$s</string>
-    <string name="storage_gb_whole">%1$.0f GB</string>
-    <string name="storage_gb_decimal">%1$.1f GB</string>
+    <string name="stats_storage">存储 %1$.1f / %2$.1f GB</string>
     <string name="dream_name">时钟</string>
     <string name="vpn">VPN</string>
     <string name="vpn_off">VPN 已关闭</string>

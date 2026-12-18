@@ -16,7 +16,6 @@ import android.content.pm.ApplicationInfo;
 import android.content.pm.ResolveInfo;
 import android.content.pm.ChangedPackages;
 import android.content.res.ColorStateList;
-import android.content.res.Resources;
 import android.graphics.Bitmap;
 import android.graphics.Canvas;
 import android.graphics.Color;
@@ -2395,7 +2394,7 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
         if (!showStats) stats.setVisibility(View.GONE);
     }
 
-    /** One quiet line, e.g. "CPU 8%  ·  Memory 2.3 / 3.8 GB  ·  Storage 3.1 GB free". Runs off the main thread. */
+    /** One quiet line, e.g. "CPU 8%  ·  Memory 2.3 / 3.8 GB  ·  Storage 4.9 / 8.0 GB". Runs off the main thread. */
     private static void appendStat(StringBuilder line, String part) {
         if (line.length() > 0) line.append("  ·  ");
         line.append(part);
@@ -2420,8 +2419,9 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
             double[] mem = memUsedOfTotalGb();
             if (mem != null) appendStat(line, getString(R.string.stats_memory, mem[0], mem[1]));
         }
-        String free = formatGb(getResources(), Environment.getDataDirectory().getFreeSpace());
-        if (!free.isEmpty()) appendStat(line, getString(R.string.stats_storage, free));
+        File data = Environment.getDataDirectory();
+        double[] storage = StorageInfo.usedOfTotalGb(data.getFreeSpace(), data.getTotalSpace());
+        if (storage != null) appendStat(line, getString(R.string.stats_storage, storage[0], storage[1]));
         return StatsText.forLocale(line.toString(), getResources().getConfiguration().getLocales().get(0));
     }
 
@@ -2538,13 +2538,6 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
         } catch (IOException e) {
             return null;
         }
-    }
-
-    private static String formatGb(Resources res, long bytes) {
-        if (bytes <= 0) return "";
-        double gb = bytes / (1024.0 * 1024 * 1024);
-        return gb >= 10 ? res.getString(R.string.storage_gb_whole, gb)
-                : res.getString(R.string.storage_gb_decimal, gb);
     }
 
     // ---- navigation ------------------------------------------------------------------------------

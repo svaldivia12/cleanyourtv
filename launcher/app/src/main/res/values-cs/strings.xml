@@ -74,9 +74,7 @@
     <string name="stats_cpu">CPU %1$d%%</string>
     <string name="stats_memory">Paměť %1$.1f / %2$.1f GB</string>
     <string name="stats_memory_mb">Paměť %1$d / %2$d MB</string>
-    <string name="stats_storage">Volné místo %1$s</string>
-    <string name="storage_gb_whole">%1$.0f GB</string>
-    <string name="storage_gb_decimal">%1$.1f GB</string>
+    <string name="stats_storage">Úložiště %1$.1f / %2$.1f GB</string>
     <string name="quick_picture">Obraz</string>
     <string name="quick_network">Síť</string>
     <string name="quick_apps">Aplikace</string>

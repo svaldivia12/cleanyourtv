@@ -24,7 +24,7 @@
     <string name="stats_cpu">CPU %1$d%%</string>
     <string name="stats_memory">หน่วยความจำ %1$.1f / %2$.1f GB</string>
     <string name="stats_memory_mb">หน่วยความจำ %1$d / %2$d MB</string>
-    <string name="stats_storage">พื้นที่ว่าง %1$s</string>
+    <string name="stats_storage">พื้นที่เก็บข้อมูล %1$.1f / %2$.1f GB</string>
     <string name="dream_name">นาฬิกา</string>
 
     <string name="launcher_settings">การตั้งค่าหน้าหลัก</string>

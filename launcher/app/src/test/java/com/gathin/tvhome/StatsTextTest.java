@@ -4,7 +4,7 @@ import java.util.Locale;
 import static org.junit.Assert.*;
 public class StatsTextTest {
     @Test public void preservesEnglishExactly() {
-        String text = "CPU 8%  ·  Memory 1202 MB free  ·  Storage 0.8 GB free";
+        String text = "CPU 8%  ·  Memory 2.3 / 3.8 GB  ·  Storage 4.9 / 8.0 GB";
         assertEquals(text, StatsText.forLocale(text, Locale.ENGLISH));
     }
     @Test public void isolatesUnitsAndPercentAsWholeMeasurements() {

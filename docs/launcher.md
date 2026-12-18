@@ -99,8 +99,8 @@ The launcher's own page has these rows, top to bottom:
   TalkBack descriptions, and the TV settings gear with them. On by default; off shows the Wi-Fi network
   name and the Settings or Launcher settings label. Inputs keeps its label either way, unless
   `icon_only_inputs` is on.
-- **Stats** on or off (CPU, memory and free storage under the clock), with **MB** or **GB** setting how
-  memory is written; the two unit buttons dim while Stats is off.
+- **Stats** on or off (CPU, memory used of total and storage used of total under the clock), with **MB** or **GB**
+  setting how memory is written; the two unit buttons dim while Stats is off.
 - **Open on start**, only with `open_on_start_choice`: Off, or an app that opens instead of Home the first
   time Home comes up after the TV starts. Once per boot, so Home and Back still reach the launcher.
 - **Follow theme (reset on-TV choices)**, which clears every choice above. Pushing or resetting a theme

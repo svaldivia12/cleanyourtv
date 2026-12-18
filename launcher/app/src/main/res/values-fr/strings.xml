@@ -24,7 +24,7 @@
     <string name="stats_cpu">CPU %1$d%%</string>
     <string name="stats_memory">Mémoire %1$.1f / %2$.1f Go</string>
     <string name="stats_memory_mb">Mémoire %1$d / %2$d Mo</string>
-    <string name="stats_storage">Stockage %1$s libre</string>
+    <string name="stats_storage">Stockage %1$.1f / %2$.1f Go</string>
     <string name="dream_name">Horloge</string>
     <string name="vpn">VPN</string>
     <string name="vpn_off">VPN désactivé</string>

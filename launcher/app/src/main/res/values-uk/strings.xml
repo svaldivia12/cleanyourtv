@@ -39,9 +39,7 @@
     <string name="shamsi_month_esfand">есфанда</string>
     <string name="stats_cpu">CPU %1$d%%</string>
     <string name="stats_memory">Пам’ять %1$.1f / %2$.1f ГБ</string>
-    <string name="stats_storage">Сховище: %1$s вільно</string>
-    <string name="storage_gb_whole">%1$.0f ГБ</string>
-    <string name="storage_gb_decimal">%1$.1f ГБ</string>
+    <string name="stats_storage">Сховище %1$.1f / %2$.1f ГБ</string>
     <string name="dream_name">Годинник</string>
     <string name="vpn">VPN</string>
     <string name="vpn_off">VPN вимкнено</string>
