@@ -2,9 +2,9 @@
 
 ## Optional selection mode
 
-Set `"app_library_selection": true` along with `"app_library": true` in a theme,
-or enable both booleans in `config.xml`, to use the library as a Home visibility
-picker. It is off by default and the standard behavior below is unchanged.
+Set `"app_library_selection": true` in a theme, with the App library on (`app_library` in
+`config.xml`), to use the library as a Home visibility picker. Selection mode is off by default and the
+standard behavior below is unchanged.
 
 In selection mode, OK toggles the green checkmark. Checked apps come first; both
 groups are alphabetized by displayed name using the TV's locale. After hiding an
@@ -15,7 +15,7 @@ Home shortcuts and never uninstalls apps.
 
 ## Optional: OK opens every app
 
-Set `"library_ok_opens": true` along with `"app_library": true` when the library is where you open the
+Set `"library_ok_opens": true`, with the App library on, when the library is where you open the
 apps a theme keeps off Home with `hidden_apps`. OK then opens every app, not only the ones on Home. Hold
 OK for Add to Home or Remove from Home, as before. Cards that are not on Home drop their "Add to Home"
 line (a new app keeps its green dot), and the hint reads "Press to open" for every app. It is off by
@@ -23,9 +23,9 @@ default, and with `app_library_selection` also on, selection mode wins.
 
 ## Standard behavior
 
-Set `"app_library": true` in a theme’s `config.json`, or enable the `app_library`
-bool in `config.xml`. It is off by default. A small glass pill appears after the
-last row of Home apps.
+Set `"app_library": false` in a theme’s `config.json` to drop the library, or change the
+`app_library` bool in `config.xml`. It is on by default since launcher 3.3. A small glass pill appears
+after the last row of Home apps.
 
 The horizontal library lists installed apps with a TV or ordinary Android launch
 activity, preferring the TV entry when both exist. It excludes services and apps
@@ -45,8 +45,10 @@ subtle tint. Updating an existing app does not mark it as new.
   Right from the final app reaches the library pill; Up returns to the last row.
   Hebrew mirrors the horizontal direction, so Left from the final app reaches it.
 
-With `"library_button": true` the library also has a round button in the top bar. Add
-`"show_library_pill": false` to drop the pill after the last row; the button is then the way in, and
+With `"library_button": true` the library also has a round button in the top bar; the button is off by
+default.
+
+Add `"show_library_pill": false` to drop the pill after the last row; the button is then the way in, and
 Down from the last row and Right from the final app (Left in Hebrew) stay where they are.
 
 With `tile_menu` on, holding OK on a Home tile offers Remove from Home as well, next to Add to dock
