@@ -1,4 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Bluetooth Connect</string>
+
+    <string name="state_on">Bluetooth</string>
+    <string name="state_off">Bluetooth off</string>
+    <string name="state_no_adapter">This TV has no Bluetooth</string>
+    <string name="need_permission">Allow Nearby devices to list the paired speakers.</string>
+
+    <string name="no_devices">No paired speakers. Pair one in the TV\'s Bluetooth settings first.</string>
+    <string name="turn_on_hint">Turn Bluetooth on in the TV\'s settings to see the paired speakers.</string>
+    <string name="hint">OK connects or disconnects a speaker.</string>
+    <string name="connected">Connected</string>
+    <string name="not_connected">Not connected</string>
+    <string name="working">Working…</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="refused">Android refused. Use the TV\'s Bluetooth settings.</string>
 </resources>
