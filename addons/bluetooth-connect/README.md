@@ -15,7 +15,7 @@ ordinary app.
 |---|---|
 | **Each paired speaker or headphones** | Shows Connected or Not connected. OK connects or disconnects it; the row says Working... until Android reports the change. A speaker that is switched off stays Not connected. |
 | **Pair accessory** | Opens the TV's own pairing screen, where a new remote, speaker or controller is added. |
-| **Turn off / Turn on** | Switches the Bluetooth radio itself. Android 13 and newer do not let an app switch it off: the row says so and opens the TV's Bluetooth page, and turning on goes through Android's own prompt. Up to Android 12L it switches at once. |
+| **Turn off / Turn on** | Switches the Bluetooth radio itself. Android 13 and newer do not let an app switch it off: the row then says so in the panel and stays put, and turning on goes through Android's own prompt. Up to Android 12L it switches at once. |
 
 The panel's header says whether Bluetooth is on. With Bluetooth off it says so and still offers Pair accessory and
 Turn on; with no paired speaker it says that instead of showing an empty list.

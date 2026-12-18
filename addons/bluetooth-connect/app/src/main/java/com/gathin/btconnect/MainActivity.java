@@ -265,7 +265,9 @@ public class MainActivity extends Activity {
         }, 12000);
     }
 
-    /** Turn on / Turn off, as the Bluetooth Toggle add-on does it: an app may switch Bluetooth itself up to 12L. */
+    /** Turn on / Turn off, exactly as the Bluetooth Toggle add-on does it: an app may switch Bluetooth itself up to
+     *  Android 12L; from Android 13 the switch is refused and the panel says so rather than sending you somewhere
+     *  else - Pair accessory is the row that opens a screen, and it stays the only one. */
     @SuppressLint("MissingPermission")
     @SuppressWarnings("deprecation")
     private void flip() {
@@ -280,28 +282,24 @@ public class MainActivity extends Activity {
                 sent = false;
             }
         }
-        if (sent) {
+        if (!sent) {
+            if (!on && open(new Intent(BluetoothAdapter.ACTION_REQUEST_ENABLE))) return;
+            // show() rebuilds the rows and would clear the note, so the note is set after it.
             show();
+            showNote(on && !States.appsMaySwitch(Build.VERSION.SDK_INT) ? R.string.settings_only : R.string.not_switched);
             return;
         }
-        // From Android 13 an app cannot switch it: turning on goes through Android's own prompt, and turning off
-        // is left to the TV's settings, which the panel opens for it.
-        if (!on && open(new Intent(BluetoothAdapter.ACTION_REQUEST_ENABLE))) return;
-        showNote(on && !States.appsMaySwitch(Build.VERSION.SDK_INT) ? R.string.settings_only : R.string.not_switched);
-        if (on) openBluetoothSettings();
+        show();
     }
 
-    /** The TV's own Bluetooth page, in the order each firmware is likeliest to answer. This add-on holds
-     *  BLUETOOTH_CONNECT (granted by install.sh), so Google TV's accessories screen opens here where a permission-less
-     *  app would be refused. */
-    private boolean openBluetoothSettings() {
-        return open(new Intent(CONNECT_INPUT)) || open(new Intent(Settings.ACTION_BLUETOOTH_SETTINGS))
-                || open(new Intent(Settings.ACTION_SETTINGS));
-    }
-
-    /** Pair accessory: the TV's pairing screen, then the panel has done its job. */
+    /** Pair accessory: the TV's own pairing screen, in the order each firmware is likeliest to answer. This add-on
+     *  holds BLUETOOTH_CONNECT (granted by install.sh), so Google TV's accessories screen opens here where a
+     *  permission-less app would be refused. The panel closes: pairing happens on that screen. */
     private void openPairing() {
-        if (openBluetoothSettings()) finish();
+        if (open(new Intent(CONNECT_INPUT)) || open(new Intent(Settings.ACTION_BLUETOOTH_SETTINGS))
+                || open(new Intent(Settings.ACTION_SETTINGS))) {
+            finish();
+        }
     }
 
     private boolean open(Intent intent) {
