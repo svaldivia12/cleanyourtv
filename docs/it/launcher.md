@@ -63,7 +63,8 @@ I temi impostano le stesse chiavi, più un colore di sfondo e uno sfondo immagin
 
 Fai clic su **Impostazioni** per le impostazioni della TV. Tieni premuto OK per il suo menu:
 
-- **Impostazioni del launcher**. Con `launcher_settings_button` un clic apre quelle, e il menu lascia fuori la voce.
+- **Impostazioni del launcher**. Con `launcher_settings_button` un clic apre quelle, le impostazioni della TV
+  passano su un pulsante a ingranaggio accanto, e il menu lascia fuori la voce.
 - **Impostazioni del produttore**, dove la TV ha un'app di impostazioni sua accanto a quella di Android (Xiaomi Cina,
   TCL/FFALCON e Fire OS sono in `settings_fallback_components`), perché quell'app ha pagine che quella di Android non ha,
   come Account e sicurezza di Xiaomi con l'interruttore dell'ADB.

@@ -57,8 +57,8 @@ Themes set the same keys plus a background colour and a wallpaper.
 
 Click **Settings** for the TV's own settings. Hold OK on it for its menu:
 
-- **Launcher settings**. With `launcher_settings_button` a click opens those instead, and the menu
-  leaves the row out.
+- **Launcher settings**. With `launcher_settings_button` a click opens those instead, the TV's own settings
+  move to a gear button beside it, and the menu leaves the row out.
 - **Native settings**, where the TV ships a settings app of its own beside Android's - Xiaomi China,
   TCL/FFALCON and Fire OS are in `settings_fallback_components` - because that app holds pages
   Android's has no row for, such as Xiaomi's Account & Security with the ADB switch.
@@ -96,8 +96,9 @@ The launcher's own page has these rows, top to bottom:
 - **Animations** on or off, and **Advanced effects** (tile lift, icon zoom and smooth ambient-colour
   transitions; they may use more memory) once animations are on.
 - **Icons only**: the Wi-Fi, Bluetooth and Settings pills as round icon buttons, their names kept as the
-  TalkBack descriptions. On by default; off shows the Wi-Fi network name and the Settings or Launcher
-  settings label. Inputs keeps its label either way, unless `icon_only_inputs` is on.
+  TalkBack descriptions, and the TV settings gear with them. On by default; off shows the Wi-Fi network
+  name and the Settings or Launcher settings label. Inputs keeps its label either way, unless
+  `icon_only_inputs` is on.
 - **Stats** on or off (CPU, memory and free storage under the clock), with **MB** or **GB** setting how
   memory is written; the two unit buttons dim while Stats is off.
 - **Open on start**, only with `open_on_start_choice`: Off, or an app that opens instead of Home the first
