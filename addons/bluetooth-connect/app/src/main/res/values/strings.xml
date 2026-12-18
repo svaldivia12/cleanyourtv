@@ -4,11 +4,18 @@
 
     <string name="state_on">Bluetooth</string>
     <string name="state_off">Bluetooth off</string>
+    <string name="state_turning_on">Turning Bluetooth on</string>
+    <string name="state_turning_off">Turning Bluetooth off</string>
     <string name="state_no_adapter">This TV has no Bluetooth</string>
     <string name="need_permission">Allow Nearby devices to list the paired speakers.</string>
 
     <string name="no_devices">No paired speakers. Pair one in the TV\'s Bluetooth settings first.</string>
     <string name="turn_on_hint">Turn Bluetooth on in the TV\'s settings to see the paired speakers.</string>
+    <string name="turn_on">Turn on</string>
+    <string name="turn_off">Turn off</string>
+    <string name="pair">Pair accessory</string>
+    <string name="settings_only">This Android version lets only Settings switch Bluetooth off.</string>
+    <string name="not_switched">Bluetooth could not be switched.</string>
     <string name="connected">Connected</string>
     <string name="not_connected">Not connected</string>
     <string name="working">Working…</string>
