@@ -27,7 +27,7 @@
     <!-- Two lines next to the clock: the long Hungarian month and weekday names do not fit on one. -->
     <string name="date_format_home">MMMM d.\nEEEE</string>
     <string name="stats_cpu">CPU %1$d%%</string>
-    <string name="stats_memory">Memória %1$d / %2$d MB</string>
+    <string name="stats_memory">Memória %1$.1f / %2$.1f GB</string>
     <string name="stats_storage">Tárhely: %1$s szabad</string>
     <string name="storage_gb_whole">%1$.0f GB</string>
     <string name="storage_gb_decimal">%1$.1f GB</string>
