@@ -3,6 +3,7 @@
     <string name="app_name">Aniciu</string>
     <string name="inputs">Entraes</string>
     <string name="settings">Axustes</string>
+    <string name="bluetooth">Bluetooth</string>
     <string name="choose_input">Entraes</string>
     <string name="connected">Coneutáu</string>
     <string name="standby">N\'espera</string>

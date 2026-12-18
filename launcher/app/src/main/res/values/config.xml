@@ -336,8 +336,8 @@
          shelf above it. false makes the dock apps simply the first tiles of one plain grid (still in dock_apps
          order, no empty slots), with names under every tile and the glow behind every focused tile. -->
     <bool name="dock_row">true</bool>
-    <!-- Inputs, Wi-Fi and Settings folded into one round gear at the top right, like Google TV: OK drops a menu
-         with the three, hold OK keeps the launcher menu. Off by default; a theme can set "top_menu": true. -->
+    <!-- Inputs, Wi-Fi, Bluetooth and Settings folded into one round gear at the top right, like Google TV: OK drops a
+         menu with the four, hold OK keeps the launcher menu. Off by default; a theme can set "top_menu": true. -->
     <bool name="top_menu">false</bool>
     <!-- A direct Launcher settings action instead of TV Settings in the header (or top_menu).
          Off by default; a theme can set "launcher_settings_button": true. -->
@@ -362,8 +362,8 @@
     <!-- A reorder button (two arrows) in the top bar. Off by default: reordering is also in the Settings
          button's long-press menu, so it needs no extra button on screen. -->
     <bool name="reorder_button">false</bool>
-    <!-- Wi-Fi and Settings as round icon-only buttons (the labels move to the talkback description); Inputs keeps
-         its label. On by default: Launcher settings' Icons only row turns it off again, and a theme can set
+    <!-- Wi-Fi, Bluetooth and Settings as round icon-only buttons (the labels move to the talkback description); Inputs
+         keeps its label. On by default: Launcher settings' Icons only row turns it off again, and a theme can set
          "icon_only_buttons": false. -->
     <bool name="icon_only_buttons">true</bool>
     <!-- The Inputs pill as a round icon button too (the label moves to the talkback description). -->
@@ -397,8 +397,8 @@
     <!-- The Wi-Fi/Ethernet pill in the top bar. false hides it (on Android 14 with Location off it can
          only say "Wi-Fi", not the network name). Can also be set with "show_network_pill" in a theme. -->
     <bool name="show_network_pill">true</bool>
-    <!-- Apps shown as round buttons with their own logo in the top bar, left of the network pill, in this order.
-         They leave the grid. Missing apps are skipped. Can also be set with "top_bar_apps" in a theme. -->
+    <!-- Apps shown as round buttons with their own logo in the top bar, left of the Bluetooth and network pills, in
+         this order. They leave the grid. Missing apps are skipped. Can also be set with "top_bar_apps" in a theme. -->
     <string-array name="top_bar_apps" translatable="false">
     </string-array>
     <!-- The Inputs pill in the top bar, shown when the TV has inputs to list. false hides it for good; what the

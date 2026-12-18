@@ -1,5 +1,6 @@
 package com.gathin.tvhome;
 
+import android.Manifest;
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
@@ -14,6 +15,41 @@ import android.provider.Settings;
  *  AOSP TV settings app's main screen where it is installed. */
 final class SystemSettings {
     private SystemSettings() {}
+
+    /** The Bluetooth Connect add-on. Its screen lists the paired speakers and headphones with their state
+     *  and connects or disconnects one, which no settings page this launcher may open does: Google TV's
+     *  accessories screen wants BLUETOOTH_CONNECT, and AOSP TV settings has no Bluetooth page at all. Named
+     *  by package only: the core build never references the add-on folders (tests/test_addons.py). */
+    static final String BLUETOOTH_APP = "com.gathin.btconnect";
+
+    /** Google TV's own way to the Remotes & Accessories screen: the pairing list, with the paired devices above
+     *  it. AOSP TV settings has no Bluetooth page at all, so on a Google TV the standard action below answers
+     *  nothing and the caller would land on the settings main screen. */
+    static final String CONNECT_INPUT = "com.google.android.intent.action.CONNECT_INPUT";
+
+    /** The TV's Bluetooth page, in the order that gives the most: the Bluetooth Connect add-on where it is
+     *  installed (paired devices with their state), the standard action where the firmware answers it, Google
+     *  TV's accessories screen where this build holds BLUETOOTH_CONNECT, and otherwise whatever {@link #intent}
+     *  falls back to. */
+    static Intent bluetoothIntent(Context context) {
+        PackageManager pm = context.getPackageManager();
+        Intent app = pm.getLeanbackLaunchIntentForPackage(BLUETOOTH_APP);
+        if (app == null) app = pm.getLaunchIntentForPackage(BLUETOOTH_APP);
+        if (app != null) return app;
+        Intent standard = new Intent(Settings.ACTION_BLUETOOTH_SETTINGS);
+        ResolveInfo resolved = pm.resolveActivity(standard, PackageManager.MATCH_DEFAULT_ONLY);
+        if (resolved != null && !resolved.activityInfo.name.contains("CTSDummy")) return standard;
+        // Google TV has no Bluetooth page of its own: its accessories screen is the one that lists and pairs
+        // remotes, and its manifest puts BLUETOOTH_CONNECT on the caller. This launcher ships without that
+        // permission (tests/test_launcher_no_network.py), so the screen is offered only to a build that holds
+        // it - a fork that adds the permission gets it, and every other set keeps the settings main screen.
+        if (context.checkSelfPermission(Manifest.permission.BLUETOOTH_CONNECT)
+                == PackageManager.PERMISSION_GRANTED) {
+            Intent accessories = new Intent(CONNECT_INPUT);
+            if (pm.resolveActivity(accessories, PackageManager.MATCH_DEFAULT_ONLY) != null) return accessories;
+        }
+        return intent(context, Settings.ACTION_BLUETOOTH_SETTINGS);
+    }
 
     static Intent intent(Context context, String action) {
         PackageManager pm = context.getPackageManager();

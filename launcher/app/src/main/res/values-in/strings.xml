@@ -3,6 +3,7 @@
     <string name="app_name">Beranda</string>
     <string name="inputs">Input</string>
     <string name="wifi">Wi-Fi</string>
+    <string name="bluetooth">Bluetooth</string>
     <string name="settings">Setelan</string>
     <string name="choose_input">Input</string>
     <string name="connected">Terhubung</string>

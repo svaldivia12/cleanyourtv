@@ -3,6 +3,7 @@
     <string name="app_name">Αρχική</string>
     <string name="inputs">Είσοδοι</string>
     <string name="wifi">Wi-Fi</string>
+    <string name="bluetooth">Bluetooth</string>
     <string name="settings">Ρυθμίσεις</string>
     <string name="choose_input">Είσοδοι</string>
     <string name="connected">Συνδεδεμένο</string>

@@ -37,6 +37,17 @@
             <action android:name="android.settings.WIFI_SETTINGS" />
         </intent>
         <intent>
+            <action android:name="android.settings.BLUETOOTH_SETTINGS" />
+        </intent>
+        <!-- The Bluetooth Connect add-on, which the Bluetooth button opens where it is installed
+             (SystemSettings.BLUETOOTH_APP). Android 11+ package visibility would hide it otherwise. -->
+        <package android:name="com.gathin.btconnect" />
+        <!-- Google TV answers no Bluetooth action; SystemSettings.bluetoothIntent uses its Remotes & Accessories
+             screen (CONNECT_INPUT) instead, which package visibility would otherwise hide. -->
+        <intent>
+            <action android:name="com.google.android.intent.action.CONNECT_INPUT" />
+        </intent>
+        <intent>
             <action android:name="android.settings.DISPLAY_SETTINGS" />
         </intent>
         <intent>

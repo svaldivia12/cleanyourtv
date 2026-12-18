@@ -3,6 +3,7 @@
     <string name="app_name">Domov</string>
     <string name="inputs">Vhodi</string>
     <string name="wifi">Wi-Fi</string>
+    <string name="bluetooth">Bluetooth</string>
     <string name="settings">Nastavitve</string>
     <string name="choose_input">Vhodi</string>
     <string name="connected">Povezano</string>

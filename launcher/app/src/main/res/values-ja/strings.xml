@@ -3,6 +3,7 @@
     <string name="app_name">ホーム</string>
     <string name="inputs">入力</string>
     <string name="wifi">Wi-Fi</string>
+    <string name="bluetooth">Bluetooth</string>
     <string name="settings">設定</string>
     <string name="choose_input">入力</string>
     <string name="connected">接続済み</string>

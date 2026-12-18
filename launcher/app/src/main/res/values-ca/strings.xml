@@ -3,6 +3,7 @@
     <string name="app_name">Inici</string>
     <string name="inputs">Entrades</string>
     <string name="wifi">Wi-Fi</string>
+    <string name="bluetooth">Bluetooth</string>
     <string name="settings">Configuració</string>
     <string name="choose_input">Entrades</string>
     <string name="connected">Connectat</string>

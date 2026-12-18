@@ -3,6 +3,7 @@
     <string name="app_name">Home</string>
     <string name="inputs">Bemenetek</string>
     <string name="wifi">Wi-Fi</string>
+    <string name="bluetooth">Bluetooth</string>
     <string name="settings">Beállítások</string>
     <string name="choose_input">Bemenetek</string>
     <string name="connected">Csatlakoztatva</string>
