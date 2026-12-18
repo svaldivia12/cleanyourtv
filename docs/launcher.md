@@ -47,7 +47,8 @@ Android 11 need it for the remote's helpers to bind after a restart; see [Troubl
 
 - the dock order, hidden apps and the Live TV package;
 - columns (tiles shrink from 5 up) and rows under the dock;
-- an optional VPN app for the network pill;
+- an optional VPN app for the network pill, and a Bluetooth button beside that pill that opens the
+  Bluetooth Connect add-on where it is installed, and the TV's own Bluetooth page otherwise;
 - `reduced_motion`, for TVs whose GPU cannot keep up.
 
 Themes set the same keys plus a background colour and a wallpaper.
@@ -94,9 +95,9 @@ The launcher's own page has these rows, top to bottom:
   Follow theme, or push the theme again.
 - **Animations** on or off, and **Advanced effects** (tile lift, icon zoom and smooth ambient-colour
   transitions; they may use more memory) once animations are on.
-- **Icons only**: the Wi-Fi and Settings pills as round icon buttons, their names kept as the TalkBack
-  descriptions. On by default; off shows the Wi-Fi network name and the Settings or Launcher settings
-  label. Inputs keeps its label either way, unless `icon_only_inputs` is on.
+- **Icons only**: the Wi-Fi, Bluetooth and Settings pills as round icon buttons, their names kept as the
+  TalkBack descriptions. On by default; off shows the Wi-Fi network name and the Settings or Launcher
+  settings label. Inputs keeps its label either way, unless `icon_only_inputs` is on.
 - **Stats** on or off (CPU, memory and free storage under the clock), with **MB** or **GB** setting how
   memory is written; the two unit buttons dim while Stats is off.
 - **Open on start**, only with `open_on_start_choice`: Off, or an app that opens instead of Home the first
