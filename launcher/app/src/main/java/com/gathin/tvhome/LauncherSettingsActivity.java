@@ -37,6 +37,7 @@ public final class LauncherSettingsActivity extends Activity {
     private TextView wallpaperChoice;
     private TextView animationsChoice;
     private TextView advancedChoice;
+    private TextView iconOnlyChoice;
     private TextView statsChoice;
     private TextView statsHint;
     private TextView statsMemoryMb;
@@ -49,6 +50,7 @@ public final class LauncherSettingsActivity extends Activity {
     private String clockFormat;
     private boolean animations;
     private boolean advancedEffects;
+    private boolean iconOnlyButtons;
     private boolean showStats;
     private boolean statsMemoryMbUnit;
 
@@ -70,6 +72,7 @@ public final class LauncherSettingsActivity extends Activity {
         clockFormat = config.clockFormat;
         animations = config.animations;
         advancedEffects = config.animations && config.advancedEffects;
+        iconOnlyButtons = config.iconOnlyButtons;
         showStats = config.showStats;
         statsMemoryMbUnit = config.statsMemoryMb;
 
@@ -155,6 +158,13 @@ public final class LauncherSettingsActivity extends Activity {
                         .show();
             }
         });
+        iconOnlyChoice = findViewById(R.id.iconOnlyChoice);
+        iconOnlyChoice.setOnClickListener(v -> {
+            iconOnlyButtons = !iconOnlyButtons;
+            choices.edit().putBoolean(Config.ICON_ONLY_BUTTONS_KEY, iconOnlyButtons).apply();
+            changed();
+            refresh();
+        });
         statsChoice = findViewById(R.id.statsChoice);
         statsHint = findViewById(R.id.statsHint);
         statsMemoryMb = findViewById(R.id.statsMemoryMb);
@@ -178,7 +188,8 @@ public final class LauncherSettingsActivity extends Activity {
             choices.edit().remove("columns").remove(Config.ROWS_BELOW_DOCK_KEY).remove("animations")
                     .remove("advanced_effects").remove(Config.WALLPAPER_CHOICE_KEY)
                     .remove(Config.DOCK_OPACITY_KEY).remove(Config.CLOCK_FORMAT_KEY).remove(OpenOnStart.KEY)
-                    .remove(Config.SHOW_STATS_KEY).remove(Config.STATS_MEMORY_UNIT_KEY).commit();
+                    .remove(Config.SHOW_STATS_KEY).remove(Config.STATS_MEMORY_UNIT_KEY)
+                    .remove(Config.ICON_ONLY_BUTTONS_KEY).commit();
             Config current = Config.load(this);
             columns = current.columns;
             rowsBelowDock = current.rowsBelowDock;
@@ -186,6 +197,7 @@ public final class LauncherSettingsActivity extends Activity {
             clockFormat = current.clockFormat;
             animations = current.animations;
             advancedEffects = current.animations && current.advancedEffects;
+            iconOnlyButtons = current.iconOnlyButtons;
             showStats = current.showStats;
             statsMemoryMbUnit = current.statsMemoryMb;
             changed();
@@ -342,6 +354,8 @@ public final class LauncherSettingsActivity extends Activity {
                 getString(advancedEffects ? R.string.on : R.string.off)));
         advancedChoice.setEnabled(animations);
         advancedChoice.setAlpha(animations ? 1f : 0.5f);
+        iconOnlyChoice.setText(getString(R.string.icon_only_buttons_state,
+                getString(iconOnlyButtons ? R.string.on : R.string.off)));
         statsChoice.setText(getString(R.string.stats_state,
                 getString(showStats ? R.string.on : R.string.off)));
         float unitAlpha = showStats ? 1f : 0.5f;
@@ -368,7 +382,8 @@ public final class LauncherSettingsActivity extends Activity {
                 || choices.contains(Config.WALLPAPER_CHOICE_KEY) || choices.contains(Config.DOCK_OPACITY_KEY)
                 || choices.contains(Config.CLOCK_FORMAT_KEY) || choices.contains(OpenOnStart.KEY)
                 || choices.contains(Config.SHOW_STATS_KEY)
-                || choices.contains(Config.STATS_MEMORY_UNIT_KEY);
+                || choices.contains(Config.STATS_MEMORY_UNIT_KEY)
+                || choices.contains(Config.ICON_ONLY_BUTTONS_KEY);
     }
 
     private void open(Intent intent) {

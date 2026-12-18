@@ -58,6 +58,7 @@
     <string name="animations_state">애니메이션: %1$s</string>
     <string name="advanced_effects">고급 효과</string>
     <string name="advanced_effects_state">고급 효과: %1$s</string>
+    <string name="icon_only_buttons_state">아이콘만: %1$s</string>
     <string name="open_on_start_label">시작 시 열기</string>
     <string name="open_on_start_state">시작 시 열기: %1$s</string>
     <string name="advanced_effects_warning">타일이 떠오르는 효과, 아이콘 확대, 부드러운 색상 전환을 추가합니다. 메모리 사용량이 늘어날 수 있으며, 실제 차이는 TV에 따라 달라집니다.</string>

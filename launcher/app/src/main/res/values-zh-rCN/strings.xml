@@ -18,6 +18,7 @@
     <string name="animations_state">动态效果：%1$s</string>
     <string name="advanced_effects">高级动态效果</string>
     <string name="advanced_effects_state">高级动态效果：%1$s</string>
+    <string name="icon_only_buttons_state">仅图标：%1$s</string>
     <string name="open_on_start_label">开机时打开</string>
     <string name="open_on_start_state">开机时打开：%1$s</string>
     <string name="advanced_effects_warning">增加卡片上浮、图标缩放和背景颜色平滑过渡；可能增加内存占用，实际变化取决于电视。</string>

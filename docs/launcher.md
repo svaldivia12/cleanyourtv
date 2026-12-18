@@ -94,6 +94,9 @@ The launcher's own page has these rows, top to bottom:
   Follow theme, or push the theme again.
 - **Animations** on or off, and **Advanced effects** (tile lift, icon zoom and smooth ambient-colour
   transitions; they may use more memory) once animations are on.
+- **Icons only**: the Wi-Fi and Settings pills as round icon buttons, their names kept as the TalkBack
+  descriptions. On by default; off shows the Wi-Fi network name and the Settings or Launcher settings
+  label. Inputs keeps its label either way, unless `icon_only_inputs` is on.
 - **Stats** on or off (CPU, memory and free storage under the clock), with **MB** or **GB** setting how
   memory is written; the two unit buttons dim while Stats is off.
 - **Open on start**, only with `open_on_start_choice`: Off, or an app that opens instead of Home the first

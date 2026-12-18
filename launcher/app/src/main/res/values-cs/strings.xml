@@ -38,6 +38,7 @@
     <string name="animations_state">Animace: %1$s</string>
     <string name="advanced_effects">Pokročilé efekty</string>
     <string name="advanced_effects_state">Pokročilé efekty: %1$s</string>
+    <string name="icon_only_buttons_state">Jen ikony: %1$s</string>
     <string name="open_on_start_label">Otevřít po spuštění</string>
     <string name="open_on_start_state">Otevřít po spuštění: %1$s</string>
     <string name="advanced_effects_warning">Přidá zvednutou dlaždici, zvětšení ikon a plynulé přechody barev. Může zvýšit spotřebu paměti, skutečný rozdíl záleží na televizi.</string>

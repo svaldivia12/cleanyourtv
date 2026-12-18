@@ -33,6 +33,7 @@
     <string name="animations_state">ภาพเคลื่อนไหว: %1$s</string>
     <string name="advanced_effects">เอฟเฟกต์ขั้นสูง</string>
     <string name="advanced_effects_state">เอฟเฟกต์ขั้นสูง: %1$s</string>
+    <string name="icon_only_buttons_state">ไอคอนเท่านั้น: %1$s</string>
     <string name="open_on_start_label">เปิดเมื่อเริ่มเครื่อง</string>
     <string name="open_on_start_state">เปิดเมื่อเริ่มเครื่อง: %1$s</string>
     <string name="advanced_effects_warning">ยกไทล์ ขยายไอคอน และเปลี่ยนสีพื้นหลังอย่างนุ่มนวล อาจใช้หน่วยความจำเพิ่มขึ้น ขึ้นอยู่กับทีวี</string>

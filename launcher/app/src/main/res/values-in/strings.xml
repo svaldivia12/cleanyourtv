@@ -41,6 +41,7 @@
     <string name="animations_state">Animasi: %1$s</string>
     <string name="advanced_effects">Efek Lanjut</string>
     <string name="advanced_effects_state">Efek lanjut: %1$s</string>
+    <string name="icon_only_buttons_state">Hanya ikon: %1$s</string>
     <string name="open_on_start_label">Buka saat mulai</string>
     <string name="open_on_start_state">Buka saat mulai: %1$s</string>
     <string name="advanced_effects_warning">Menambah tile terangkat, zoom ikon, dan transisi warna yang halus. Dapat menambah penggunaan memori; perbedaan aktual tergantung TV Anda.</string>

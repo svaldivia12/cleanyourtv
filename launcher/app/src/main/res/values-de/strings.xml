@@ -68,6 +68,7 @@
     <string name="animations_state">Animationen: %1$s</string>
     <string name="advanced_effects">Erweiterte Effekte</string>
     <string name="advanced_effects_state">Erweiterte Effekte: %1$s</string>
+    <string name="icon_only_buttons_state">Nur Symbole: %1$s</string>
     <string name="open_on_start_label">Beim Start öffnen</string>
     <string name="open_on_start_state">Beim Start öffnen: %1$s</string>
     <string name="advanced_effects_warning">Hebt Kacheln an, vergrößert Symbole und glättet Farbübergänge. Kann den Speicherverbrauch erhöhen; die Wirkung hängt vom TV ab.</string>

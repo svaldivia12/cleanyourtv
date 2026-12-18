@@ -59,6 +59,7 @@
     <string name="animations_state">アニメーション: %1$s</string>
     <string name="advanced_effects">高度な効果</string>
     <string name="advanced_effects_state">高度な効果: %1$s</string>
+    <string name="icon_only_buttons_state">アイコンのみ: %1$s</string>
     <string name="open_on_start_label">起動時に開く</string>
     <string name="open_on_start_state">起動時に開く: %1$s</string>
     <string name="advanced_effects_warning">タイルが浮き上がる動き、アイコンのズーム、滑らかな色の変化を加えます。メモリ使用量が増える場合があり、実際の差はTVによって異なります。</string>

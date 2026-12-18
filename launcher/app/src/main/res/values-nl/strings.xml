@@ -42,6 +42,7 @@
     <string name="animations_state">Animaties: %1$s</string>
     <string name="advanced_effects">Geavanceerde effecten</string>
     <string name="advanced_effects_state">Geavanceerde effecten: %1$s</string>
+    <string name="icon_only_buttons_state">Alleen pictogrammen: %1$s</string>
     <string name="open_on_start_label">Openen bij opstarten</string>
     <string name="open_on_start_state">Openen bij opstarten: %1$s</string>
     <string name="advanced_effects_warning">Voegt een zwevende tegel, icoonzoom en vloeiende kleurovergangen toe. Kan meer geheugen gebruiken; het werkelijke verschil hangt af van je tv.</string>

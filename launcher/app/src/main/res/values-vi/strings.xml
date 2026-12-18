@@ -34,6 +34,7 @@
     <string name="animations_state">Hiệu ứng: %1$s</string>
     <string name="advanced_effects">Hiệu ứng nâng cao</string>
     <string name="advanced_effects_state">Hiệu ứng nâng cao: %1$s</string>
+    <string name="icon_only_buttons_state">Chỉ biểu tượng: %1$s</string>
     <string name="open_on_start_label">Mở khi khởi động</string>
     <string name="open_on_start_state">Mở khi khởi động: %1$s</string>
     <string name="advanced_effects_warning">Thêm hiệu ứng ô nổi lên, phóng to biểu tượng và chuyển màu mượt. Có thể tốn thêm bộ nhớ; mức chênh lệch tùy từng TV.</string>

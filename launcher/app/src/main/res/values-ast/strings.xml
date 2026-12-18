@@ -42,6 +42,7 @@
     <string name="animations_state">Animaciones: %1$s</string>
     <string name="advanced_effects">Efeutos avanzaos</string>
     <string name="advanced_effects_state">Efeutos avanzaos: %1$s</string>
+    <string name="icon_only_buttons_state">Solo iconos: %1$s</string>
     <string name="open_on_start_label">Abrir al aniciar</string>
     <string name="open_on_start_state">Abrir al aniciar: %1$s</string>
     <string name="advanced_effects_warning">Eleva les tarxetes, amplía los iconos y anidia les transiciones de color. Pue aumentar l\'usu de memoria; la diferencia real depende del to televisor.</string>

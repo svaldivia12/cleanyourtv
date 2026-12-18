@@ -57,6 +57,8 @@ final class Config {
     }
 
     static final String SHOW_STATS_KEY = "show_stats";
+    /** Launcher settings' Icons only row: Wi-Fi and Settings as round icons (config.xml icon_only_buttons). */
+    static final String ICON_ONLY_BUTTONS_KEY = "icon_only_buttons";
     /** On-TV choice: {@code "mb"} or {@code "gb"} (default). */
     static final String STATS_MEMORY_UNIT_KEY = "stats_memory_unit";
     private static final String THEME_REVISION_NAME = "theme_revision";
@@ -715,6 +717,7 @@ final class Config {
         if (chosenRows >= 0 && chosenRows <= 3) rowsBelow = chosenRows;
         animations = choices.getBoolean("animations", animations);
         advancedEffects = choices.getBoolean("advanced_effects", advancedEffects);
+        iconOnlyButtons = choices.getBoolean(ICON_ONLY_BUTTONS_KEY, iconOnlyButtons);
         if (choices.contains(SHOW_STATS_KEY)) showStats = choices.getBoolean(SHOW_STATS_KEY, showStats);
         boolean statsMemoryMb = "mb".equals(choices.getString(STATS_MEMORY_UNIT_KEY, "gb"));
         File wallpaper = dir != null ? new File(dir, WALLPAPER_NAME) : null;
@@ -812,12 +815,13 @@ final class Config {
             if (!"absent".equals(token)) editor.remove("columns").remove("animations")
                     .remove("advanced_effects").remove(ROWS_BELOW_DOCK_KEY).remove(WALLPAPER_CHOICE_KEY)
                     .remove(DOCK_OPACITY_KEY).remove(CLOCK_FORMAT_KEY)
-                    .remove(SHOW_STATS_KEY).remove(STATS_MEMORY_UNIT_KEY);
+                    .remove(SHOW_STATS_KEY).remove(STATS_MEMORY_UNIT_KEY).remove(ICON_ONLY_BUTTONS_KEY);
             editor.putString(THEME_SIGNATURE_KEY, signature).commit();
         } else if (!seen.equals(signature)) {
             choices.edit().remove("columns").remove("animations").remove("advanced_effects")
                     .remove(ROWS_BELOW_DOCK_KEY).remove(WALLPAPER_CHOICE_KEY).remove(DOCK_OPACITY_KEY)
                     .remove(CLOCK_FORMAT_KEY).remove(SHOW_STATS_KEY).remove(STATS_MEMORY_UNIT_KEY)
+                    .remove(ICON_ONLY_BUTTONS_KEY)
                     .putString(THEME_SIGNATURE_KEY, signature).commit();
         }
     }

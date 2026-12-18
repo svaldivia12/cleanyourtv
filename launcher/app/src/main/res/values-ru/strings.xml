@@ -82,6 +82,7 @@
     <string name="animations_state">Анимация: %1$s</string>
     <string name="advanced_effects">Расширенные эффекты</string>
     <string name="advanced_effects_state">Расширенные эффекты: %1$s</string>
+    <string name="icon_only_buttons_state">Только значки: %1$s</string>
     <string name="open_on_start_label">Открывать при запуске</string>
     <string name="open_on_start_state">Открывать при запуске: %1$s</string>
     <string name="advanced_effects_warning">Приподнимает плитки, увеличивает значки и сглаживает переходы цвета. Может увеличить расход памяти; результат зависит от телевизора.</string>

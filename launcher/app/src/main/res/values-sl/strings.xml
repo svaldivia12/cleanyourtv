@@ -60,6 +60,7 @@
     <string name="animations_state">Animacije: %1$s</string>
     <string name="advanced_effects">Napredni učinki</string>
     <string name="advanced_effects_state">Napredni učinki: %1$s</string>
+    <string name="icon_only_buttons_state">Samo ikone: %1$s</string>
     <string name="open_on_start_label">Odpri ob zagonu</string>
     <string name="open_on_start_state">Odpri ob zagonu: %1$s</string>
     <string name="advanced_effects_warning">Doda učinek privzdignjene ploščice, povečavo ikone in gladke barvne prehode. Učinki lahko povečajo porabo pomnilnika, odvisno od televizorja.</string>

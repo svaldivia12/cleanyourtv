@@ -39,6 +39,7 @@
     <string name="animations_state">Animacije: %1$s</string>
     <string name="advanced_effects">Napredni efekti</string>
     <string name="advanced_effects_state">Napredni efekti: %1$s</string>
+    <string name="icon_only_buttons_state">Samo ikone: %1$s</string>
     <string name="open_on_start_label">Otvori pri pokretanju</string>
     <string name="open_on_start_state">Otvori pri pokretanju: %1$s</string>
     <string name="advanced_effects_warning">Podiže pločice, uvećava ikone i ublažava prelaze boja. Može povećati potrošnju memorije, zavisno od TV-a.</string>

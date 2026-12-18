@@ -112,6 +112,7 @@
     <string name="animations_state">Animações: %1$s</string>
     <string name="advanced_effects">Efeitos avançados</string>
     <string name="advanced_effects_state">Efeitos avançados: %1$s</string>
+    <string name="icon_only_buttons_state">Apenas ícones: %1$s</string>
     <string name="open_on_start_label">Abrir ao iniciar</string>
     <string name="open_on_start_state">Abrir ao iniciar: %1$s</string>
     <string name="advanced_effects_warning">Adiciona elevação do bloco, zoom no ícone e transições de cor suaves. Pode usar mais memória; a diferença real depende da sua TV.</string>

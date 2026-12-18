@@ -44,6 +44,7 @@
     <string name="animations_state">Animácie: %1$s</string>
     <string name="advanced_effects">Pokročilé efekty</string>
     <string name="advanced_effects_state">Pokročilé efekty: %1$s</string>
+    <string name="icon_only_buttons_state">Iba ikony: %1$s</string>
     <string name="open_on_start_label">Otvoriť po spustení</string>
     <string name="open_on_start_state">Otvoriť po spustení: %1$s</string>
     <string name="advanced_effects_warning">Pridá zdvihnutú dlaždicu, priblíženie ikony a plynulé prechody farieb. Môže zvýšiť spotrebu pamäte; skutočný rozdiel závisí od televízora.</string>

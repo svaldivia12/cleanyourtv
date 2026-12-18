@@ -49,6 +49,7 @@
     <string name="animations_state">Animációk: %1$s</string>
     <string name="advanced_effects">Speciális effektek</string>
     <string name="advanced_effects_state">Speciális effektek: %1$s</string>
+    <string name="icon_only_buttons_state">Csak ikonok: %1$s</string>
     <string name="open_on_start_label">Megnyitás indításkor</string>
     <string name="open_on_start_state">Megnyitás indításkor: %1$s</string>
     <string name="advanced_effects_warning">Kiemelt csempét, ikonnagyítást és finom színátmeneteket ad hozzá. Növelheti a memóriahasználatot; a tényleges hatás a TV-től függ.</string>

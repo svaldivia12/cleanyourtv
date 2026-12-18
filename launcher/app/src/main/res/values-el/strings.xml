@@ -59,6 +59,7 @@
     <string name="animations_state">Κινούμενα εφέ: %1$s</string>
     <string name="advanced_effects">Προηγμένα εφέ</string>
     <string name="advanced_effects_state">Προηγμένα εφέ: %1$s</string>
+    <string name="icon_only_buttons_state">Μόνο εικονίδια: %1$s</string>
     <string name="open_on_start_label">Άνοιγμα κατά την εκκίνηση</string>
     <string name="open_on_start_state">Άνοιγμα κατά την εκκίνηση: %1$s</string>
     <string name="advanced_effects_warning">Προσθέτει ανυψωμένα πλακίδια, μεγέθυνση εικονιδίων και ομαλές μεταβάσεις χρωμάτων. Μπορεί να αυξήσει τη χρήση μνήμης· η διαφορά εξαρτάται από την TV σας.</string>

@@ -35,6 +35,7 @@
     <string name="animations_state">Animacions: %1$s</string>
     <string name="advanced_effects">Efectes avançats</string>
     <string name="advanced_effects_state">Efectes avançats: %1$s</string>
+    <string name="icon_only_buttons_state">Només icones: %1$s</string>
     <string name="open_on_start_label">Obre en iniciar</string>
     <string name="open_on_start_state">Obre en iniciar: %1$s</string>
     <string name="advanced_effects_warning">Eleva les targetes, amplia les icones i suavitza els canvis de color. Pot augmentar l’ús de memòria; depèn del televisor.</string>
