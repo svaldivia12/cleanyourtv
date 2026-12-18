@@ -66,6 +66,7 @@ import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.RelativeLayout;
 import android.widget.PopupWindow;
+import android.widget.TextClock;
 import android.widget.TextView;
 import android.widget.Toast;
 
@@ -478,6 +479,15 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
         homeAppKeys = RemoteKeys.parseAppKeys(cfg.appKeys);
         clockFormat = cfg.clockFormat;
         ClockFormat.apply(getWindow().getDecorView(), clockFormat);
+        // Home's date in English and Spanish carries the ISO date in brackets on one line (HomeDate); every
+        // other language keeps date_format_home, which a locale may split over two lines.
+        String homeDate = HomeDate.patternFor(getResources().getConfiguration().getLocales().get(0).getLanguage());
+        if (homeDate != null) {
+            TextClock date = findViewById(R.id.date);
+            date.setFormat12Hour(homeDate);
+            date.setFormat24Hour(homeDate);
+            date.setSingleLine(true);
+        }
         homeHoldAppKeys = RemoteKeys.parseHoldAppKeys(cfg.appKeys);
         appLibrarySelection = cfg.appLibrarySelection;
         libraryOkOpens = cfg.libraryOkOpens;
