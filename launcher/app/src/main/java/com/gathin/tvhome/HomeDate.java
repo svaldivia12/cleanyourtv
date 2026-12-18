@@ -1,14 +1,14 @@
 package com.gathin.tvhome;
 
 /**
- * Home's date in English and Spanish: the weekday and month names with the ISO date after them, on one
- * line, "Friday, 18 December [2026-12-18]". Every other language keeps its own date_format_home, and the
- * clock screensaver and the race times keep date_format.
+ * Home's date in English and Spanish: the ISO date on one line with the weekday and month names under
+ * it, "2026-12-18" over "Friday, 18 December". Every other language keeps its own date_format_home, and
+ * the clock screensaver and the race times keep date_format.
  */
 final class HomeDate {
 
-    /** The brackets are quoted so the formatter prints them; MM and dd carry the leading zero. */
-    static final String PATTERN = "EEEE, d MMMM '['yyyy-MM-dd']'";
+    /** The line break puts the weekday under the ISO date, as the two-line locales do; MM and dd carry the leading zero. */
+    static final String PATTERN = "yyyy-MM-dd\nEEEE, d MMMM";
 
     private HomeDate() {
     }
