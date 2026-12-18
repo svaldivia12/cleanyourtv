@@ -96,7 +96,7 @@ A home screen that looks like an Apple TV and gets out of the way:
 | **The rest of your apps in a grid** | Slides up when you press Down. |
 | **One floating glass highlight** | Springs from tile to tile. The focused tile lifts and shows its name. |
 | **Three frosted buttons** | Inputs (HDMI ports under the names you gave them in the TV's settings, AV, Live TV), Wi-Fi or Ethernet with the network name, Settings. |
-| **A greeting, a thin clock and the date** | In [Outfit](https://fonts.google.com/specimen/Outfit), and a matching Clock screensaver. Set `show_stats` in config or a theme for one line under the clock: CPU, memory used of total and storage used of total. It stays off unless you turn it on, and it refreshes only while Home is on screen. |
+| **A greeting, a thin clock and the date** | In [Outfit](https://fonts.google.com/specimen/Outfit), and a matching Clock screensaver. Set `show_stats` in config or a theme for one line centred above the clock: CPU, memory used of total and storage used of total. It stays off unless you turn it on, and it refreshes only while Home is on screen. |
 | **Themes and module cards** | Themes change colours, wallpaper, dock and columns without a rebuild, and module cards let other apps plug a tile in, only with your say-so. |
 
 And a TV that stops working against you: no sponsored rows, no "Discover" nags, no analytics
@@ -338,7 +338,7 @@ your own, and you decide you have the right to show them.
    | `wallpaper_dim` | Black overlay in percent. Leave at 0 when the pictures are already darkened. |
    | `dock_glass`, `dock_opacity` | A frosted-glass dock band (30 to 100%) so the picture shows behind the tiles. |
    | `greeting_name` | A name after the greeting: "Good evening, Sam". |
-   | `show_stats`, `app_library`, `reduced_motion` | A stats line under the clock, an App library pill, calmer motion for weak GPUs. |
+   | `show_stats`, `app_library`, `reduced_motion` | A stats line centred above the clock, an App library pill, calmer motion for weak GPUs. |
 
 4. **Push it to the TV** (this restarts Home once, and keeps the Home-key helper working):
 

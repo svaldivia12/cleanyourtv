@@ -161,7 +161,7 @@ final class Config {
     final boolean focusOvershoot;
     final String vpnApp;
     final boolean showHomeSettingsShortcut;
-    /** One line under the clock: CPU, memory used of total, storage used of total. Off unless config, a theme, or on-TV settings turn it on. */
+    /** One line of its own, centred above the clock: CPU, memory used of total, storage used of total. Off unless config, a theme, or on-TV settings turn it on. */
     final boolean showStats;
     /** Stats memory as whole MB (true) or GB with one decimal (false). On-TV choice; default GB. */
     final boolean statsMemoryMb;

@@ -44,7 +44,7 @@
     <string name="stats_memory_mb">Memory %1$d / %2$d MB</string>
     <string name="stats_storage">Storage %1$.1f / %2$.1f GB</string>
     <string name="stats_state">Stats: %1$s</string>
-    <string name="stats_hint">Shows CPU, memory and storage under the clock on the home screen, as used / total. MB or GB sets how memory is written.</string>
+    <string name="stats_hint">Shows CPU, memory and storage in a centred line above the clock on the home screen, as used / total. MB or GB sets how memory is written.</string>
     <string name="dream_name">Clock</string>
     <string name="vpn">VPN</string>
     <string name="vpn_off">VPN off</string>

@@ -39,7 +39,7 @@ brings the TV back to Live TV whenever it comes on. In a theme's `config.json`:
 - `boot_to_live_tv` opens Live TV on the first Home after a boot. The remote's power button is a standby with no
   boot, so `open_on_start_choice` with `open_on_start_on_wake` covers waking up: pick the Live TV app once on the
   TV (hold OK on Settings, Launcher settings, Open on start), and every screen-on opens it.
-- `show_stats` adds the line under the clock. Apps cannot read `/proc/stat` on this firmware, so it shows memory
+- `show_stats` adds the line above the clock. Apps cannot read `/proc/stat` on this firmware, so it shows memory
   and storage without a CPU figure.
 
 Push it with `tools/theme.sh` and the theme folder you keep it in.

@@ -506,8 +506,9 @@
          "focus_overshoot" in a theme's config.json. -->
     <bool name="focus_overshoot">true</bool>
 
-    <!-- One line under the clock: CPU, memory used of total and storage used of total. Off by default; a theme can set
-         "show_stats": true. Nothing is read, and the clock does not move, while this is false. -->
+    <!-- One line of its own, centred above the clock: CPU, memory used of total and storage used of total. Off by
+         default; a theme can set "show_stats": true. Nothing is read, and the clock does not move, while this is
+         false. -->
     <bool name="show_stats">false</bool>
 
     <!-- Each team's next game in the F1 panel's place under the clock, rotating with the theme's F1 weekend: the package

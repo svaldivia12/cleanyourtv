@@ -1,7 +1,7 @@
 # LumiFlow (Mi Box S theme)
 
 A device theme for the Xiaomi Mi Box S (MIBOX4, Android TV 9, 2 GB): frosted-glass dock over rotating
-photos, an app library button, one stats line under the clock and calmer motion. It is only a
+photos, an app library button, one stats line above the clock and calmer motion. It is only a
 `config.json`: no launcher code changes and no pictures are shipped. "LumiFlow" is just this folder's
 name, not a registered brand.
 
@@ -16,7 +16,7 @@ name, not a registered brand.
 | `wallpaper`, `wallpaper_rotation_minutes: 1`, `wallpaper_order: shuffle` | Rotates the pictures in `wallpapers/`. The interval is whole minutes: 1 is the fastest, and `0.25` is read as `0`, which stops the rotation. |
 | `dock_glass`, `dock_opacity: 75` | The dock band as frosted glass, so the picture shows behind the tiles. |
 | `app_library` | An App library pill after the last Home row. |
-| `show_stats` | CPU, memory used of total and storage used of total under the clock. |
+| `show_stats` | CPU, memory used of total and storage used of total in a centred line above the clock. |
 | `reduced_motion` | Less bounce and fading; kinder to a 2 GB box. |
 
 ## Your own photos

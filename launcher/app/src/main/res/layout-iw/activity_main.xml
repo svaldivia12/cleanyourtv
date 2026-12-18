@@ -204,6 +204,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_alignParentEnd="true"
+                android:layout_below="@id/stats"
                 android:layout_toEndOf="@+id/topButtons"
                 android:layout_marginStart="16dp"
                 android:orientation="horizontal"
@@ -335,19 +336,15 @@
                 </LinearLayout>
             </LinearLayout>
 
-            <!-- Shown only when show_stats is on. Outside leftBlock, so the top buttons stay level with the clock
-                 row; gone, it takes no space. -->
+            <!-- Shown only when show_stats is on. Its own centred row above the clock, so the clock and the top
+                 buttons below it stay level; gone, it takes no space and the clock keeps the top. -->
             <TextView
                 android:id="@+id/stats"
-                android:layout_width="wrap_content"
-                android:layout_below="@id/leftBlock"
-                android:layout_alignStart="@id/leftBlock"
-                android:layout_alignEnd="@id/leftBlock"
-                android:gravity="right"
-                android:textDirection="rtl"
-                android:layout_marginEnd="6dp"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="2dp"
+                android:layout_alignParentTop="true"
+                android:gravity="center"
+                android:textDirection="rtl"
                 android:singleLine="true"
                 android:ellipsize="end"
                 android:textColor="#D9FFFFFF"
