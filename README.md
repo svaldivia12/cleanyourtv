@@ -91,9 +91,9 @@ A home screen that looks like an Apple TV and gets out of the way:
 
 | Part | What it looks like |
 |---|---|
-| **A pitch-black home** | A dock of your four favourite apps in a rounded band, where Apple TV puts it. |
-| **A top shelf** | Names the focused app in large type, with an ambient glow in a colour taken from its artwork. |
-| **The rest of your apps in a grid** | Slides up when you press Down. |
+| **A pitch-black home** | Your favourite apps in one plain grid, each with its name underneath. A theme's `dock_row` parks them in a rounded band at the bottom, where Apple TV puts it. |
+| **A top shelf** | With `dock_row`, names the focused dock app in large type, with an ambient glow in a colour taken from its artwork. |
+| **The rest of your apps** | The same grid: it scrolls up when you press Down. |
 | **One floating glass highlight** | Springs from tile to tile. The focused tile lifts and shows its name. |
 | **Three frosted buttons** | Inputs (HDMI ports under the names you gave them in the TV's settings, AV, Live TV), Wi-Fi or Ethernet with the network name, Settings. |
 | **A greeting, a thin clock and the date** | In [Outfit](https://fonts.google.com/specimen/Outfit), and a matching Clock screensaver. Set `show_stats` in config or a theme for one line centred above the clock: CPU, memory used of total and storage used of total. It stays off unless you turn it on, and it refreshes only while Home is on screen. |
@@ -104,8 +104,8 @@ phoning home, no apps you never asked for.
 
 | | |
 |---|---|
-| ![The top shelf names the focused app over an ambient glow in its colour](docs/focus-2-up-netflix.png) | ![The Inputs popup: HDMI ports with what is connected, AV and Live TV](docs/inputs-menu.jpg) |
-| *Top shelf and ambient glow* | *Inputs: HDMI with connection state, AV, Live TV* |
+| ![The top shelf names the focused dock app over an ambient glow in its colour](docs/focus-2-up-netflix.png) | ![The Inputs popup: HDMI ports with what is connected, AV and Live TV](docs/inputs-menu.jpg) |
+| *Top shelf and ambient glow, with `dock_row`* | *Inputs: HDMI with connection state, AV, Live TV* |
 | ![The grid with the glass highlight on a tile and its name beneath](docs/focus-1-fancode.png) | ![The Clock screensaver: a thin clock drifting over the glow](docs/clock-screensaver.png) |
 | *The grid, one glass highlight, the tile's name* | *Clock screensaver, drifts so nothing burns in* |
 | ![The aurora theme: a wallpaper and tinted pills, pushed without a rebuild](themes/aurora/screenshot.jpg) | ![Six columns and a six-app dock from a theme's config.json](themes/six-columns/screenshot.jpg) |
@@ -287,7 +287,7 @@ set is in [Troubleshooting](docs/TROUBLESHOOTING.md).
 
 | What | How it works |
 |---|---|
-| **Configure** | Dock order, hidden apps, Live TV app, 4 to 7 tiles per row, reduced motion. All in [`config.xml`](launcher/app/src/main/res/values/config.xml) |
+| **Configure** | Dock order, hidden apps, Live TV app, 4 to 7 tiles per row, reduced motion, and `dock_row` for the dock band (off by default). All in [`config.xml`](launcher/app/src/main/res/values/config.xml) |
 | **Settings on the TV** | Hold OK on Settings for launcher settings. Optional `launcher_settings_button` makes a normal click open them directly, with a gear button beside it for the TV's own settings; those also stay on the settings page and their app tile. |
 | **Themes** | Background, wallpaper and layout from a `config.json` pushed over Wi-Fi, no rebuild. Thirty-five ship in [`themes/`](themes/), the built-in `default/` included |
 | **36 languages** | Follows the TV's language, with a fully mirrored right-to-left layout for Hebrew |

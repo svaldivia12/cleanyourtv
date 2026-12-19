@@ -112,8 +112,8 @@ Un écran d'accueil au style Apple TV, qui sait se faire oublier :
 
 | Élément | À quoi il ressemble |
 |---|---|
-| **Un accueil noir profond** | Un dock de vos quatre applications préférées dans un bandeau arrondi, là où Apple TV le place. |
-| **Une étagère supérieure** | Affiche en grands caractères le nom de l'application sélectionnée, avec un halo d'ambiance dont la couleur est tirée de son illustration. |
+| **Un accueil noir profond** | Vos applications préférées dans une grille simple, chacune avec son nom en dessous. Avec `dock_row` dans un thème, elles se placent dans un bandeau arrondi en bas, là où Apple TV le place. |
+| **Une étagère supérieure** | Avec `dock_row`, affiche en grands caractères le nom de l'application du dock sélectionnée, avec un halo d'ambiance dont la couleur est tirée de son illustration. |
 | **Le reste de vos applications en grille** | Elle remonte quand vous appuyez sur Bas. |
 | **Un seul reflet de verre flottant** | Il bondit de vignette en vignette. La vignette sélectionnée se soulève et affiche son nom. |
 | **Trois boutons en verre dépoli** | Entrées (les ports HDMI sous les noms que vous leur avez donnés dans les réglages du téléviseur, AV, TV en direct), Wi-Fi ou Ethernet avec le nom du réseau, Paramètres. |
@@ -125,7 +125,7 @@ plus d'analytique qui renvoie des données, plus d'applications que vous n'avez 
 
 | | |
 |---|---|
-| ![L'étagère supérieure affiche le nom de l'application sélectionnée sur un halo de sa couleur](docs/focus-2-up-netflix.png) | ![La fenêtre Entrées : ports HDMI avec ce qui y est branché, AV et TV en direct](docs/inputs-menu.jpg) |
+| ![L'étagère supérieure affiche le nom de l'application du dock sélectionnée sur un halo de sa couleur](docs/focus-2-up-netflix.png) | ![La fenêtre Entrées : ports HDMI avec ce qui y est branché, AV et TV en direct](docs/inputs-menu.jpg) |
 | *Étagère supérieure et halo d'ambiance* | *Entrées : HDMI avec l'état de connexion, AV, TV en direct* |
 | ![La grille avec le reflet de verre sur une vignette et son nom en dessous](docs/focus-1-fancode.png) | ![L'économiseur d'écran Horloge : une horloge fine qui dérive sur le halo](docs/clock-screensaver.png) |
 | *La grille, un seul reflet de verre, le nom de la vignette* | *Économiseur d'écran Horloge : il se déplace pour que rien ne marque l'écran* |

@@ -200,15 +200,17 @@ Launcher
 - Ask how many dock slots I want (4, 5, 6 or 7), which apps, and their order; keep four if I have no
   preference. The reference launcher already supports this: use `columns` and `dock_apps` in
   `launcher/app/src/main/res/values/config.xml` or a theme's `config.json`, without adding a new layout.
-- Design, Apple TV 4K style: pitch black background; a dock row at the bottom of the screen inside a
-  slightly lighter rounded band holding the apps I pick; the rest of the apps in a grid with the same
-  number of columns below that scrolls up when I press Down; one translucent "glass" highlight
-  that springs from tile to tile instead of per-tile borders; the focused tile scales up slightly and
-  shows its name underneath; above the dock, the focused dock app's name in large light type with an
-  ambient glow in a colour sampled from its banner; frosted pill buttons top right for Inputs, Wi-Fi
-  (showing the network name) and Settings; a greeting, a large thin clock and the date top left in a
-  downloaded open-licence typeface such as Outfit. Inputs opens a compact glass dropdown under the pill
-  listing the HDMI ports, AV and Live TV, switching via the TV input framework.
+  The dock band itself is off unless `dock_row` is true.
+- Design, Apple TV 4K style: pitch black background; my apps in one plain grid with their names underneath,
+  or, when I ask for a dock (`dock_row` in `config.xml` or a theme, off by default), a dock row at the
+  bottom of the screen inside a slightly lighter rounded band holding the apps I pick, with the rest of
+  the apps in a grid with the same number of columns below that scrolls up when I press Down; one
+  translucent "glass" highlight that springs from tile to tile instead of per-tile borders; the focused
+  tile scales up slightly and shows its name underneath; with the dock, the focused dock app's name above
+  it in large light type with an ambient glow in a colour sampled from its banner; frosted pill buttons
+  top right for Inputs, Wi-Fi (showing the network name) and Settings; a greeting, a large thin clock and
+  the date top left in a downloaded open-licence typeface such as Outfit. Inputs opens a compact glass
+  dropdown under the pill listing the HDMI ports, AV and Live TV, switching via the TV input framework.
 - Make D-pad navigation deterministic: Up/Down move exactly one row, Up from the dock goes to the top
   bar, the ends of the top bar don't fall through to tiles. Remember the last focused tile.
 - Keep it light: the TV has about 1 GB of RAM. No blur, no video, no network polling.
@@ -238,5 +240,6 @@ Verify
 
 ---
 
-Expect to answer three or four checklist questions (which apps you use, the dock size and app order,
-whether to keep the voice assistant, Chromecast and firmware updates). Everything is reversible.
+Expect to answer three or four checklist questions (which apps you use, the dock size and app order
+if you want a dock, whether to keep the voice assistant, Chromecast and firmware updates). Everything is
+reversible.

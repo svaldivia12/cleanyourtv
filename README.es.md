@@ -90,9 +90,9 @@ Una pantalla de inicio con diseño similar a Apple TV, rápida y sin distraccion
 
 | Elemento | Cómo es |
 |---|---|
-| **Una pantalla de inicio totalmente negra** | Un dock con tus cuatro aplicaciones favoritas en una barra redondeada, al estilo de Apple TV. |
-| **Una zona de destacados en la parte superior** | Muestra el nombre de la app seleccionada en letras grandes, con un resplandor ambiental en un color extraído del icono de la app. |
-| **El resto de aplicaciones en una cuadrícula** | Se deslizan hacia arriba cuando pulsas la flecha abajo en el mando. |
+| **Una pantalla de inicio totalmente negra** | Tus aplicaciones favoritas en una cuadrícula, cada una con su nombre debajo. Con `dock_row` en un tema se colocan en una barra redondeada abajo, al estilo de Apple TV. |
+| **Una zona de destacados en la parte superior** | Con `dock_row`, muestra el nombre de la app del dock en foco en letras grandes, con un resplandor ambiental en un color extraído del icono de la app. |
+| **El resto de aplicaciones** | En la misma cuadrícula: se desplazan hacia arriba cuando pulsas la flecha abajo en el mando. |
 | **Un único foco flotante con efecto de cristal** | Se desplaza suavemente de un elemento a otro. El icono seleccionado se eleva y muestra su nombre. |
 | **Tres botones con efecto de cristal esmerilado** | Entradas (puertos HDMI con los nombres personalizados que hayas definido en los ajustes del televisor, AV y TV en directo), Wi-Fi o Ethernet con el nombre de la red, y Ajustes. |
 | **Un saludo, un reloj discreto y la fecha** | Mostrados en la fuente [Outfit](https://fonts.google.com/specimen/Outfit), con un salvapantallas de reloj con el mismo estilo. Configura `show_stats` en la configuración o en un tema para ver una línea bajo el reloj con la CPU, memoria RAM libre y almacenamiento disponible. Permanece desactivada hasta que la habilitas y solo se actualiza mientras la pantalla de inicio está a la vista. |
@@ -102,8 +102,8 @@ Y un televisor que deja de molestarte: sin filas patrocinadas, sin recomendacion
 
 | | |
 |---|---|
-| ![La zona de destacados muestra la aplicación en foco sobre un brillo ambiental del color correspondiente](docs/focus-2-up-netflix.png) | ![El menú Entradas: puertos HDMI con el estado de conexión, AV y TV en directo](docs/inputs-menu.jpg) |
-| *Zona de destacados y brillo ambiental* | *Entradas: HDMI con estado de conexión, AV y TV en directo* |
+| ![La zona de destacados muestra la aplicación del dock en foco sobre un brillo ambiental del color correspondiente](docs/focus-2-up-netflix.png) | ![El menú Entradas: puertos HDMI con el estado de conexión, AV y TV en directo](docs/inputs-menu.jpg) |
+| *Zona de destacados y brillo ambiental, con `dock_row`* | *Entradas: HDMI con estado de conexión, AV y TV en directo* |
 | ![La cuadrícula con el foco de cristal sobre un elemento y el nombre justo debajo](docs/focus-1-fancode.png) | ![El salvapantallas Reloj: un reloj discreto flotando sobre el resplandor](docs/clock-screensaver.png) |
 | *La cuadrícula, el foco de cristal y el nombre del elemento* | *Salvapantallas Reloj, con movimiento para evitar retenciones en la pantalla* |
 | ![El tema aurora: fondo de pantalla y botones personalizados, aplicados sin recompilar](themes/aurora/screenshot.jpg) | ![Seis columnas y un dock con seis aplicaciones definidas en el config.json del tema](themes/six-columns/screenshot.jpg) |

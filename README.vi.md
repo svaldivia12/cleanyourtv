@@ -61,7 +61,7 @@ Vì sao cần sao chép kho lưu trữ: trợ lý dùng luôn `tools/disable.sh`
 
 ## Launcher có gì
 
-- **Màn hình chính tối giản**: nền tối, mặc định bốn ứng dụng hay dùng trên thanh dock phía dưới.
+- **Màn hình chính tối giản**: nền tối, các ứng dụng hay dùng trong một lưới duy nhất, mỗi ô có tên bên dưới. Theme đặt `dock_row` thì chúng nằm trên thanh dock phía dưới.
 - **Tên ứng dụng đang chọn**: hiện tên ứng dụng chữ lớn, kèm ánh màu lấy từ banner của ứng dụng (không có banner thì
   lấy từ icon).
 - **Lưới ứng dụng**: bấm xuống để xem thêm ứng dụng, mỗi hàng 4, 5, 6 hoặc 7 ô.
@@ -74,7 +74,7 @@ Vì sao cần sao chép kho lưu trữ: trợ lý dùng luôn `tools/disable.sh`
 - **Theme**: đổi màu, hình nền, thanh dock và số cột bằng file cấu hình, không cần build lại.
 - **Thẻ module**: ứng dụng khác có thể thêm thẻ lên màn hình chính, chỉ hiện khi bạn đồng ý.
 
-![Ứng dụng đang chọn và ánh màu nền](docs/focus-2-up-netflix.png)
+![Ứng dụng đang chọn và ánh màu nền (khi bật `dock_row`)](docs/focus-2-up-netflix.png)
 
 ### Chỉnh cài đặt ngay trên TV
 

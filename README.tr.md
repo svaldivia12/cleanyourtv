@@ -89,8 +89,8 @@ Apple TV'ye benzeyen ve yolunuza çıkmayan bir ana ekran:
 
 | Bölüm | Nasıl görünür |
 |---|---|
-| **Kapkara bir ana ekran** | En sevdiğiniz dört uygulamanın, Apple TV'deki yerinde, yuvarlatılmış bir şerit içinde durduğu bir dock. |
-| **Bir üst raf** | Odaklanılan uygulamanın adını büyük yazıyla gösterir; arkasında uygulamanın görselinden alınan renkte bir ortam ışıltısı vardır. |
+| **Kapkara bir ana ekran** | En sevdiğiniz uygulamalar tek bir ızgarada, her birinin adı altında. Bir temada `dock_row` ile Apple TV'deki yerinde, yuvarlatılmış bir şerit içinde dururlar. |
+| **Bir üst raf** | `dock_row` ile odaklanılan dock uygulamasının adını büyük yazıyla gösterir; arkasında uygulamanın görselinden alınan renkte bir ortam ışıltısı vardır. |
 | **Diğer uygulamalarınız bir ızgarada** | Aşağı tuşuna bastığınızda yukarı kayar. |
 | **Tek bir yüzen cam vurgu** | Kutucuktan kutucuğa yaylanarak geçer. Odaklanılan kutucuk yükselir ve adını gösterir. |
 | **Üç buzlu cam düğme** | Girişler (TV ayarlarında verdiğiniz adlarla HDMI portları, AV, Canlı TV), ağ adıyla birlikte Wi-Fi veya Ethernet, Ayarlar. |
@@ -102,8 +102,8 @@ analitik yok, hiç istemediğiniz uygulamalar yok.
 
 | | |
 |---|---|
-| ![Üst raf, odaklanılan uygulamanın adını kendi rengindeki ortam ışıltısının üzerinde gösterir](docs/focus-2-up-netflix.png) | ![Girişler açılır penceresi: bağlı olanlarla HDMI portları, AV ve Canlı TV](docs/inputs-menu.jpg) |
-| *Üst raf ve ortam ışıltısı* | *Girişler: bağlantı durumuyla HDMI, AV, Canlı TV* |
+| ![Üst raf, odaklanılan dock uygulamasının adını kendi rengindeki ortam ışıltısının üzerinde gösterir](docs/focus-2-up-netflix.png) | ![Girişler açılır penceresi: bağlı olanlarla HDMI portları, AV ve Canlı TV](docs/inputs-menu.jpg) |
+| *Üst raf ve ortam ışıltısı, `dock_row` ile* | *Girişler: bağlantı durumuyla HDMI, AV, Canlı TV* |
 | ![Bir kutucuğun üzerinde cam vurgu ve altında adıyla ızgara](docs/focus-1-fancode.png) | ![Saat ekran koruyucusu: ışıltının üzerinde kayan ince bir saat](docs/clock-screensaver.png) |
 | *Izgara, tek cam vurgu, kutucuğun adı* | *Saat ekran koruyucusu, ekran izi kalmasın diye kayar* |
 | ![Aurora teması: yeniden derlemeden gönderilen bir duvar kâğıdı ve renk tonlu düğmeler](themes/aurora/screenshot.jpg) | ![Bir temanın config.json dosyasından altı sütun ve altı uygulamalık dock](themes/six-columns/screenshot.jpg) |

@@ -111,8 +111,8 @@ Apple TV ga oʻxshagan va yoʻlingizdan chetga chiqadigan bosh ekran:
 
 | Qism | Qanday koʻrinadi |
 |---|---|
-| **Qop-qora bosh ekran** | Sevimli toʻrt ilovangiz Apple TV dagi joyida, yumaloq lenta ichida joylashgan dock. |
-| **Yuqori javon** | Fokusdagi ilova nomini katta shriftda koʻrsatadi; orqasida uning rasmidan olingan rangda muhit porlashi bor. |
+| **Qop-qora bosh ekran** | Sevimli ilovalaringiz bitta oddiy panjarada, har birining nomi ostida. Mavzuda `dock_row` bilan ular Apple TV dagi joyida, yumaloq lenta ichida turadi. |
+| **Yuqori javon** | `dock_row` bilan fokusdagi dock ilovasi nomini katta shriftda koʻrsatadi; orqasida uning rasmidan olingan rangda muhit porlashi bor. |
 | **Qolgan ilovalaringiz panjarada** | Pastga bosganingizda yuqoriga siljiydi. |
 | **Bitta suzuvchi shisha taʼkid** | Katakchadan katakchaga sakrab oʻtadi. Fokusdagi katakcha koʻtariladi va nomini koʻrsatadi. |
 | **Uchta muzli tugma** | Kirishlar (televizor sozlamalarida bergan nomlaringiz bilan HDMI portlar, AV, Jonli TV), tarmoq nomi bilan Wi-Fi yoki Ethernet, Sozlamalar. |
@@ -124,7 +124,7 @@ maʼlumot yuboradigan analitika yoʻq, hech soʻramagan ilovalaringiz yoʻq.
 
 | | |
 |---|---|
-| ![Yuqori javon fokusdagi ilova nomini uning rangidagi muhit porlashi ustida koʻrsatadi](docs/focus-2-up-netflix.png) | ![Kirishlar oynasi: ulangan narsalar bilan HDMI portlar, AV va Jonli TV](docs/inputs-menu.jpg) |
+| ![Yuqori javon fokusdagi dock ilovasi nomini uning rangidagi muhit porlashi ustida koʻrsatadi](docs/focus-2-up-netflix.png) | ![Kirishlar oynasi: ulangan narsalar bilan HDMI portlar, AV va Jonli TV](docs/inputs-menu.jpg) |
 | *Yuqori javon va muhit porlashi* | *Kirishlar: ulanish holati bilan HDMI, AV, Jonli TV* |
 | ![Katakcha ustida shisha taʼkid va ostida nomi bilan panjara](docs/focus-1-fancode.png) | ![Soat ekran himoyachisi: porlash ustida siljiydigan ingichka soat](docs/clock-screensaver.png) |
 | *Panjara, bitta shisha taʼkid, katakcha nomi* | *Soat ekran himoyachisi, iz qolmasin deb siljiydi* |

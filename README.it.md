@@ -78,7 +78,8 @@ Perché clonare: l'assistente usa `tools/disable.sh` e `launcher/build-and-insta
 
 ## Cosa offre il launcher
 
-- **Home essenziale**: sfondo scuro e, di serie, quattro app preferite nel dock in basso.
+- **Home essenziale**: sfondo scuro e, di serie, le tue app preferite in un'unica griglia, ciascuna con il nome
+  sotto; con `dock_row` in un tema finiscono nel dock in basso.
 - **Nome dell'app selezionata**: mostra il nome in grande, con un alone di colore preso dal banner dell'app (o dall'icona,
   se non ha un banner).
 - **Griglia delle app**: premi giù per vedere le altre app, con 4, 5, 6 o 7 riquadri per riga.
@@ -95,7 +96,7 @@ Perché clonare: l'assistente usa `tools/disable.sh` e `launcher/build-and-insta
 - **Add-on**: app facoltative che si agganciano come schede modulo; stanno in [`addons/`](addons/) e non fanno mai
   parte del launcher. Temi, opzioni e add-on, con le schermate: [cleanyour.tv/addons](https://cleanyour.tv/addons).
 
-![App selezionata e alone di colore sullo sfondo](docs/focus-2-up-netflix.png)
+![App selezionata e alone di colore sullo sfondo (con `dock_row` attivo)](docs/focus-2-up-netflix.png)
 
 ### Regolare le impostazioni direttamente sulla TV
 

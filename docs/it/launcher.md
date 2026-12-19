@@ -52,7 +52,8 @@ hanno bisogno perché gli aiuti per il telecomando si colleghino dopo un riavvio
 
 [`config.xml`](../../launcher/app/src/main/res/values/config.xml) imposta:
 
-- l'ordine del dock, le app nascoste e il pacchetto della TV in diretta;
+- l'ordine del dock, le app nascoste e il pacchetto della TV in diretta, e `dock_row` (disattivato di serie:
+  le app del dock sono le prime della griglia);
 - le colonne (i riquadri si rimpiccioliscono da 5 in su) e le righe sotto il dock;
 - un'app VPN facoltativa per la pillola di rete;
 - `reduced_motion`, per le TV la cui GPU non regge il ritmo.
@@ -69,7 +70,7 @@ Fai clic su **Impostazioni** per le impostazioni della TV. Tieni premuto OK per 
   TCL/FFALCON e Fire OS sono in `settings_fallback_components`), perché quell'app ha pagine che quella di Android non ha,
   come Account e sicurezza di Xiaomi con l'interruttore dell'ADB.
 - **Schede modulo**, con `module_cards`.
-- **Modifica dock**, con `dock_row`.
+- **Modifica dock**, con `dock_row` (disattivato di serie).
 - **Riordina le app**: OK prende un'app, le frecce la spostano, Indietro la posa e un secondo Indietro finisce. Con
   `tile_menu` (attivo di serie dalla 3.3), tenendo premuto OK su un riquadro si ha **Sposta**, che prende subito quell'app.
 - **Riavvia…** mentre `HomeKeyService` è in esecuzione, che apre il menu di accensione del sistema (un launcher non può
@@ -82,7 +83,7 @@ Home** (con la libreria app) e **Info app** dove il firmware ha quella pagina. A
 e ci mette l'app; Sostituisci chiede invece l'app, e le due si scambiano di posto. Indietro torna un passo indietro, e
 dal primo passo esce dal menu. Un posto vuoto nel dock non ha menu.
 
-**Modifica dock** (la voce del menu Impostazioni, con `dock_row`) apre la stessa modalità dall'altro capo: il
+**Modifica dock** (la voce del menu Impostazioni, con `dock_row`, disattivato di serie) apre la stessa modalità dall'altro capo: il
 focus parte dal dock, OK su un posto attenua gli altri posti e il focus passa alla griglia, dove OK su un
 qualsiasi riquadro scambia quell'app con il posto scelto e chiude la modalità. Le frecce spostano il focus come
 sempre, e un'app sotto OK non viene mai aperta mentre la modalità è attiva. Indietro torna un passo indietro -
@@ -94,7 +95,7 @@ La pagina del launcher ha queste righe, dall'alto in basso:
 - **Riordina le app**, solo con `launcher_settings_button`, la stessa del menu.
 - **App per riga** 4, 5, 6 o 7; **Righe sotto il dock** da 0 a 3, quante righe di riquadri restano visibili sotto la
   barra del dock; **Opacità della barra del dock** 100%, 70%, 50% o 30%. Le ultime due fanno qualcosa solo mentre il
-  dock è una riga a sé (`dock_row`, attivo di serie).
+  dock è una riga a sé (`dock_row`, disattivato di serie).
 - **Orologio**: **Sistema** segue l'impostazione a 12 o 24 ore della TV; **12 ore** o **24 ore** imposta così gli
   orologi del launcher (Home e salvaschermo dell'orologio), qualunque cosa usi la TV (`clock_format` in un tema).
 - **Sfondo**: un'immagine dalla raccolta del tema (o il suo `wallpaper.jpg`), **Nessuno** o **Predefinito del tema**.

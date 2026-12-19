@@ -108,8 +108,8 @@ Uma tela inicial com visual semelhante ao da Apple TV, que não fica no caminho:
 
 | Parte | Como é |
 |---|---|
-| **Uma tela inicial totalmente preta** | Um dock com seus quatro aplicativos favoritos em uma faixa arredondada, como na Apple TV. |
-| **Uma área de destaque no topo** | Mostra o nome do aplicativo em foco em letras grandes, com um brilho ambiente em uma cor extraída da imagem do aplicativo. |
+| **Uma tela inicial totalmente preta** | Seus aplicativos favoritos em uma grade única, cada um com o nome embaixo. Com `dock_row` em um tema, eles ficam em uma faixa arredondada na parte de baixo, como na Apple TV. |
+| **Uma área de destaque no topo** | Com `dock_row`, mostra o nome do aplicativo do dock em foco em letras grandes, com um brilho ambiente em uma cor extraída da imagem do aplicativo. |
 | **Os demais aplicativos em uma grade** | Deslizam para cima quando você pressiona a seta para baixo. |
 | **Um único destaque flutuante com efeito de vidro** | Se move suavemente de um bloco para outro. O bloco em foco se eleva e exibe seu nome. |
 | **Três botões com efeito de vidro fosco** | Entradas (portas HDMI com os nomes que você definiu nas configurações da TV, AV e TV ao vivo), Wi-Fi ou Ethernet com o nome da rede e Configurações. |
@@ -121,7 +121,8 @@ sem análises enviadas para servidores externos e sem aplicativos que você nunc
 
 | | |
 |---|---|
-| ![A área de destaque mostra o aplicativo em foco sobre um brilho ambiente na cor correspondente](docs/focus-2-up-netflix.png) | ![O menu Entradas: portas HDMI com o que está conectado, AV e TV ao vivo](docs/inputs-menu.jpg) |
+| ![A área de destaque mostra o aplicativo do dock em foco sobre um brilho ambiente na cor correspondente](docs/focus-2-up-netflix.png) | ![O menu Entradas: portas HDMI com o que está conectado, AV e TV ao vivo](docs/inputs-menu.jpg) |
+| *Área de destaque e brilho ambiente, com `dock_row`* | *Entradas: HDMI com estado de conexão, AV, TV ao vivo* |
 | *Área de destaque e brilho ambiente* | *Entradas: HDMI com status da conexão, AV e TV ao vivo* |
 | ![A grade com o destaque de vidro sobre um bloco e o nome logo abaixo](docs/focus-1-fancode.png) | ![A proteção de tela Relógio: um relógio discreto flutuando sobre o brilho](docs/clock-screensaver.png) |
 | *A grade, um destaque de vidro e o nome do bloco* | *Proteção de tela Relógio, com movimento para evitar marcas permanentes na tela* |

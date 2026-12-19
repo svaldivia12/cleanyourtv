@@ -45,7 +45,8 @@ Android 11 need it for the remote's helpers to bind after a restart; see [Troubl
 
 [`config.xml`](../launcher/app/src/main/res/values/config.xml) sets:
 
-- the dock order, hidden apps and the Live TV package;
+- the dock order, hidden apps and the Live TV package, and `dock_row` (off by default: the dock apps are
+  the first tiles of one plain grid, names under them);
 - columns (tiles shrink from 5 up) and rows under the dock;
 - an optional VPN app for the network pill, and a Bluetooth button beside that pill that opens the
   Bluetooth Connect add-on where it is installed, and the TV's own Bluetooth page otherwise;
@@ -63,7 +64,7 @@ Click **Settings** for the TV's own settings. Hold OK on it for its menu:
   TCL/FFALCON and Fire OS are in `settings_fallback_components` - because that app holds pages
   Android's has no row for, such as Xiaomi's Account & Security with the ADB switch.
 - **Module cards**, with `module_cards`.
-- **Edit dock**, with `dock_row`.
+- **Edit dock**, with `dock_row` (off by default).
 - **Reorder apps**: OK picks an app up, the arrows move it, Back places it, and Back again finishes.
   With `tile_menu` (on by default since 3.3), holding OK on a tile offers **Move**, which picks that app up straight away.
 - **Restart…** while `HomeKeyService` runs, which opens the system power menu (a launcher may not
@@ -76,7 +77,7 @@ app library) and **App info** where the firmware has that page. Add to dock asks
 swaps the app into it; Replace asks for the app instead, and the two swap places. Back goes a step back,
 and from the first step it leaves the menu. An empty dock place has no menu.
 
-**Edit dock** (the Settings menu row, with `dock_row`) starts the same mode from the other end: focus begins
+**Edit dock** (the Settings menu row, with `dock_row`, off by default) starts the same mode from the other end: focus begins
 on the dock, OK on a place dims the other places, and focus moves on to the grid, where OK on any tile swaps
 that app into the chosen place and ends the mode. Arrows move focus as usual, and an app under OK is never
 opened while the mode is on. Back goes one step back - from choosing the app to choosing the place, then out
@@ -87,7 +88,7 @@ The launcher's own page has these rows, top to bottom:
 - **Reorder apps**, only with `launcher_settings_button`, the same as the menu's.
 - **Apps per row** 4, 5, 6 or 7; **Rows below dock** 0 to 3, how many rows of tiles stay visible under the
   dock band; **Dock band opacity** 100%, 70%, 50% or 30%. The last two only do anything while the dock is
-  its own row (`dock_row`, on by default).
+  its own row (`dock_row`, off by default).
 - **Clock**: **System** follows the TV's 12- or 24-hour setting; **12-hour** or **24-hour** sets the launcher's
   clocks (Home and the clock screensaver) to that, whatever the TV uses (`clock_format` in a theme).
 - **Wallpaper**: one picture from the theme's collection (or its `wallpaper.jpg`), **None**, or **Theme

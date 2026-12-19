@@ -87,8 +87,8 @@ Egy kezdőképernyő, amely úgy néz ki, mint egy Apple TV, és nem áll az uta
 
 | Rész | Hogyan néz ki |
 |---|---|
-| **Koromfekete kezdőképernyő** | A négy kedvenc alkalmazásod dockja egy lekerekített sávban, ott, ahová az Apple TV teszi. |
-| **Felső polc** | Nagy betűkkel megnevezi a fókuszban lévő alkalmazást, a grafikájából vett színű környezeti ragyogással. |
+| **Koromfekete kezdőképernyő** | Kedvenc alkalmazásaid egyetlen egyszerű rácsban, mindegyik nevével alatta. Ha egy téma `dock_row`-t állít be, egy lekerekített sávban állnak lent, ott, ahová az Apple TV teszi. |
+| **Felső polc** | `dock_row` esetén nagy betűkkel megnevezi a fókuszban lévő dock-alkalmazást, a grafikájából vett színű környezeti ragyogással. |
 | **A többi alkalmazásod rácsban** | A lefelé gomb megnyomására csúszik fel. |
 | **Egy lebegő üvegkiemelés** | Csempéről csempére ugrik. A fókuszban lévő csempe megemelkedik, és mutatja a nevét. |
 | **Három matt gomb** | Bemenetek (HDMI portok azokon a neveken, amelyeket a tévé beállításaiban adtál nekik, AV, Élő TV), Wi-Fi vagy Ethernet a hálózat nevével, Beállítások. |
@@ -100,8 +100,8 @@ hazatelefonáló analitika, nincsenek olyan alkalmazások, amelyeket soha nem k�
 
 | | |
 |---|---|
-| ![A felső polc megnevezi a fókuszban lévő alkalmazást, a színében ragyogó környezeti fénnyel](docs/focus-2-up-netflix.png) | ![A Bemenetek felugró ablak: HDMI portok azzal, mi van csatlakoztatva, AV és Élő TV](docs/inputs-menu.jpg) |
-| *Felső polc és környezeti ragyogás* | *Bemenetek: HDMI csatlakozási állapottal, AV, Élő TV* |
+| ![A felső polc megnevezi a fókuszban lévő dock-alkalmazást, a színében ragyogó környezeti fénnyel](docs/focus-2-up-netflix.png) | ![A Bemenetek felugró ablak: HDMI portok azzal, mi van csatlakoztatva, AV és Élő TV](docs/inputs-menu.jpg) |
+| *Felső polc és környezeti ragyogás, `dock_row` esetén* | *Bemenetek: HDMI csatlakozási állapottal, AV, Élő TV* |
 | ![A rács, üvegkiemeléssel egy csempén és a nevével alatta](docs/focus-1-fancode.png) | ![Az Óra képernyővédő: vékony óra sodródik a ragyogás felett](docs/clock-screensaver.png) |
 | *A rács, egy üvegkiemelés, a csempe neve* | *Óra képernyővédő, sodródik, hogy semmi ne égjen be* |
 | ![Az aurora téma: háttérkép és színezett pirulák, újraépítés nélkül feltöltve](themes/aurora/screenshot.jpg) | ![Hat oszlop és hatalkalmazásos dock egy téma config.json fájljából](themes/six-columns/screenshot.jpg) |

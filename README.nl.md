@@ -91,8 +91,8 @@ Een startscherm dat eruitziet als Apple TV en niet in de weg zit:
 
 | Onderdeel | Hoe het eruitziet |
 |---|---|
-| **Een diepzwart startscherm** | Een dock met je vier favoriete apps in een afgeronde balk, op de plek waar Apple TV die ook toont. |
-| **Een bovenbalk** | Toont de geselecteerde app in grote letters, met een sfeervolle gloed in een kleur uit de illustratie van die app. |
+| **Een diepzwart startscherm** | Je favoriete apps in één gewoon raster, elk met de naam eronder. Met `dock_row` in een thema staan ze in een afgeronde balk onderaan, op de plek waar Apple TV die ook toont. |
+| **Een bovenbalk** | Met `dock_row`: toont de geselecteerde dock-app in grote letters, met een sfeervolle gloed in een kleur uit de illustratie van die app. |
 | **De overige apps in een raster** | Schuift omhoog wanneer je op Omlaag drukt. |
 | **Eén zwevende glazen markering** | Springt van tegel naar tegel. De geselecteerde tegel komt omhoog en toont de naam. |
 | **Drie matglazen knoppen** | Ingangen (HDMI-poorten met de namen die je in de tv-instellingen hebt ingesteld, AV en Live-tv), wifi of ethernet met de netwerknaam, en Instellingen. |
@@ -104,7 +104,7 @@ En een tv die je niet langer tegenwerkt: geen gesponsorde rijen, geen opdringeri
 | | |
 |---|---|
 | ![De bovenbalk toont de geselecteerde app boven een sfeervolle gloed in de kleur van de app](docs/focus-2-up-netflix.png) | ![Het menu Ingangen: HDMI-poorten met aangesloten apparaten, AV en Live-tv](docs/inputs-menu.jpg) |
-| *Bovenbalk en sfeervolle gloed* | *Ingangen: HDMI met verbindingsstatus, AV en Live-tv* |
+| *Bovenbalk en sfeervolle gloed, met `dock_row`* | *Ingangen: HDMI met verbindingsstatus, AV en Live-tv* |
 | ![Het raster met een glazen markering op een tegel en de naam eronder](docs/focus-1-fancode.png) | ![De klokschermbeveiliging: een subtiele klok die over de gloed beweegt](docs/clock-screensaver.png) |
 | *Het raster, één glazen markering en de naam van de tegel* | *Klokschermbeveiliging beweegt om inbranden te voorkomen* |
 | ![Het aurora-thema: een achtergrond en gekleurde knoppen, toegepast zonder opnieuw te bouwen](themes/aurora/screenshot.jpg) | ![Zes kolommen en een dock met zes apps uit config.json van een thema](themes/six-columns/screenshot.jpg) |
@@ -832,7 +832,7 @@ Hiervoor heb je JDK 17 en Android SDK-platform 34 nodig. Op macOS: `brew install
 <details>
 <summary><b>Configureren</b></summary>
 
-[`config.xml`](launcher/app/src/main/res/values/config.xml) bepaalt de volgorde van het dock, verborgen apps, het pakket voor Live-tv, het aantal kolommen (vanaf vijf kolommen worden de tegels kleiner), rijen onder het dock, een optionele VPN-app voor de netwerkindicator en `reduced_motion` voor tv's waarvan de GPU de animaties niet kan bijhouden. Thema's stellen dezelfde sleutels in en voegen een achtergrondkleur en wallpaper toe.
+[`config.xml`](launcher/app/src/main/res/values/config.xml) bepaalt de volgorde van het dock, verborgen apps, het pakket voor Live-tv, het aantal kolommen (vanaf vijf kolommen worden de tegels kleiner), rijen onder het dock, `dock_row` voor de dockbalk (standaard uit), een optionele VPN-app voor de netwerkindicator en `reduced_motion` voor tv's waarvan de GPU de animaties niet kan bijhouden. Thema's stellen dezelfde sleutels in en voegen een achtergrondkleur en wallpaper toe.
 
 </details>
 
@@ -841,7 +841,7 @@ Hiervoor heb je JDK 17 en Android SDK-platform 34 nodig. Op macOS: `brew install
 
 - Klik op **Instellingen** om de eigen instellingen van de tv te openen. Houd OK ingedrukt om het menu te openen: **Launcherinstellingen** (met `launcher_settings_button` opent een gewone klik deze direct en wordt de optie uit het menu weggelaten), **Native instellingen** wanneer de tv naast Androids instellingen een eigen instellingen-app heeft — onder meer bij Xiaomi China, TCL/FFALCON en Fire OS, vermeld in `settings_fallback_components` — omdat die app pagina's bevat die Android niet aanbiedt, zoals Account en beveiliging van Xiaomi met de ADB-schakelaar; **Modulekaarten** met `module_cards`; **Dock bewerken** met `dock_row`; **Apps herschikken**; en **Opnieuw starten…** wanneer `HomeKeyService` actief is, waarmee het systeemmenu voor energie wordt geopend (een launcher kan de tv mogelijk niet zelf herstarten). De eigen pagina van de launcher bevat van boven naar beneden de volgende opties:
   - **Apps herschikken**, alleen met `launcher_settings_button`: druk op OK om een app op te pakken, gebruik de pijltjes om deze te verplaatsen, druk op Terug om hem neer te zetten en nogmaals op Terug om af te sluiten.
-  - **Apps per rij**: 4, 5, 6 of 7; **Rijen onder het dock**: 0 tot 3, het aantal tegelrijen dat onder de dockbalk zichtbaar blijft; **Dekking van de dockbalk**: 100%, 70%, 50% of 30%. De laatste twee opties werken alleen als het dock een eigen rij heeft (`dock_row`, standaard ingeschakeld).
+  - **Apps per rij**: 4, 5, 6 of 7; **Rijen onder het dock**: 0 tot 3, het aantal tegelrijen dat onder de dockbalk zichtbaar blijft; **Dekking van de dockbalk**: 100%, 70%, 50% of 30%. De laatste twee opties werken alleen als het dock een eigen rij heeft (`dock_row`, standaard uitgeschakeld).
   - **Achtergrondafbeelding**: kies één afbeelding uit de collectie van het thema (of `wallpaper.jpg`), **Geen** of **Standaard van thema**. De gekozen afbeelding blijft actief en de rotatie stopt totdat je Standaard van thema kiest, Thema volgen selecteert of het thema opnieuw toepast.
   - **Animaties** in- of uitschakelen en, zodra animaties zijn ingeschakeld, **Geavanceerde effecten** (tegels optillen, pictogrammen vergroten en vloeiende overgangen tussen omgevingskleuren; deze kunnen meer geheugen gebruiken).
   - **Openen bij opstarten**, alleen met `open_on_start_choice`: Uit, of een app die de eerste keer na het opstarten van de tv wordt geopend in plaats van het startscherm. Dit gebeurt één keer per opstart, zodat Home en Terug daarna nog steeds naar de launcher gaan.

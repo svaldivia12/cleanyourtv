@@ -140,8 +140,9 @@ any violation drops that one card, with a log line and no other effect.
    columns, that is the first grid tile. With fewer `dock_apps` than columns, the free dock slots take
    the first grid apps (`fill_dock`, on by default), so a shown card fills the free dock slot, since
    the dock is then simply the first row; with `fill_dock` false the free slots stay empty and a
-   shown card is the first grid tile. In the dock, the top shelf shows the label and the glow uses
-   the accent; in the grid, the name line under the focused tile shows the label and the caption,
+   shown card is the first grid tile. `dock_row` is off by default, so the dock apps are simply the
+   first tiles of the plain grid; with it on, the top shelf shows the card's label and the glow uses
+   the accent, and in the grid the name line under the focused tile shows the label and the caption,
    as far as they fit on one line. A card uses the app's own banner (or icon) for its artwork.
 7. Hide. A hidden card leaves the app's ordinary tile exactly as before: hiding a card never
    removes an app, and showing one never installs anything. A card is hidden or shown again from

@@ -85,8 +85,8 @@ Einen Startbildschirm, der wie ein Apple TV aussieht und sich zurückhält:
 
 | Teil | So sieht es aus |
 |---|---|
-| **Ein tiefschwarzes Home** | Ein Dock mit deinen vier Lieblings-Apps in einem abgerundeten Band, dort, wo Apple TV es hinlegt. |
-| **Ein Top-Regal** | Nennt die fokussierte App in großer Schrift, mit einem Umgebungsleuchten in einer Farbe aus ihrem Bild. |
+| **Ein tiefschwarzes Home** | Deine Lieblings-Apps in einem schlichten Raster, jede mit ihrem Namen darunter. Mit `dock_row` in einem Theme stehen sie in einem abgerundeten Band unten, dort, wo Apple TV es hinlegt. |
+| **Ein Top-Regal** | Mit `dock_row`: nennt die fokussierte Dock-App in großer Schrift, mit einem Umgebungsleuchten in einer Farbe aus ihrem Bild. |
 | **Die übrigen Apps in einem Raster** | Schiebt sich nach oben, wenn du Unten drückst. |
 | **Eine schwebende Glas-Markierung** | Springt von Kachel zu Kachel. Die fokussierte Kachel hebt sich und zeigt ihren Namen. |
 | **Drei mattierte Knöpfe** | Eingänge (HDMI-Anschlüsse unter den Namen aus den TV-Einstellungen, AV, Live-TV), WLAN oder Ethernet mit dem Netzwerknamen, Einstellungen. |
@@ -98,8 +98,8 @@ die nach Hause telefoniert, keine Apps, um die du nie gebeten hast.
 
 | | |
 |---|---|
-| ![Das Top-Regal nennt die fokussierte App über einem Leuchten in ihrer Farbe](docs/focus-2-up-netflix.png) | ![Das Eingänge-Menü: HDMI-Anschlüsse mit dem, was angeschlossen ist, AV und Live-TV](docs/inputs-menu.jpg) |
-| *Top-Regal und Umgebungsleuchten* | *Eingänge: HDMI mit Verbindungsstatus, AV, Live-TV* |
+| ![Das Top-Regal nennt die fokussierte Dock-App über einem Leuchten in ihrer Farbe](docs/focus-2-up-netflix.png) | ![Das Eingänge-Menü: HDMI-Anschlüsse mit dem, was angeschlossen ist, AV und Live-TV](docs/inputs-menu.jpg) |
+| *Top-Regal und Umgebungsleuchten, mit `dock_row`* | *Eingänge: HDMI mit Verbindungsstatus, AV, Live-TV* |
 | ![Das Raster mit der Glas-Markierung auf einer Kachel und ihrem Namen darunter](docs/focus-1-fancode.png) | ![Der Uhr-Bildschirmschoner: eine dünne Uhr, die über dem Leuchten wandert](docs/clock-screensaver.png) |
 | *Das Raster, eine Glas-Markierung, der Name der Kachel* | *Uhr-Bildschirmschoner, wandert, damit nichts einbrennt* |
 | ![Das Aurora-Theme: ein Hintergrund und getönte Pillen, ohne neuen Build aufgespielt](themes/aurora/screenshot.jpg) | ![Sechs Spalten und ein Dock mit sechs Apps aus der config.json eines Themes](themes/six-columns/screenshot.jpg) |
