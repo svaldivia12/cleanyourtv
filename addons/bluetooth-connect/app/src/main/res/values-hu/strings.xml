@@ -14,8 +14,9 @@
     <string name="pair">Tartozék párosítása</string>
     <string name="connected">Csatlakoztatva</string>
     <string name="not_connected">Nincs csatlakoztatva</string>
-    <string name="working">Folyamatban…</string>
     <string name="connect">Csatlakoztatás</string>
+    <string name="connecting">Csatlakoztatás…</string>
     <string name="disconnect">Leválasztás</string>
+    <string name="disconnecting">Leválasztás…</string>
     <string name="refused">Az Android elutasította. Használja a TV Bluetooth-beállításait.</string>
 </resources>

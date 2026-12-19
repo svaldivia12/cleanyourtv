@@ -14,8 +14,9 @@
     <string name="pair">アクセサリをペアリング</string>
     <string name="connected">接続済み</string>
     <string name="not_connected">未接続</string>
-    <string name="working">処理中…</string>
     <string name="connect">接続</string>
+    <string name="connecting">接続中…</string>
     <string name="disconnect">切断</string>
+    <string name="disconnecting">切断中…</string>
     <string name="refused">Android が拒否しました。TV の Bluetooth 設定を使ってください。</string>
 </resources>

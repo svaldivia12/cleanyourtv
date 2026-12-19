@@ -14,8 +14,9 @@
     <string name="pair">Sparuj akcesorium</string>
     <string name="connected">Podłączone</string>
     <string name="not_connected">Niepodłączone</string>
-    <string name="working">Przetwarzanie…</string>
     <string name="connect">Połącz</string>
+    <string name="connecting">Łączenie…</string>
     <string name="disconnect">Rozłącz</string>
+    <string name="disconnecting">Rozłączanie…</string>
     <string name="refused">Android odmówił. Użyj ustawień Bluetooth telewizora.</string>
 </resources>

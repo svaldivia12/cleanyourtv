@@ -14,8 +14,9 @@
     <string name="pair">اقتران ملحق</string>
     <string name="connected">متصل</string>
     <string name="not_connected">غير متصل</string>
-    <string name="working">جارٍ العمل…</string>
     <string name="connect">اتصال</string>
+    <string name="connecting">جارٍ الاتصال…</string>
     <string name="disconnect">قطع الاتصال</string>
+    <string name="disconnecting">جارٍ قطع الاتصال…</string>
     <string name="refused">رفض Android. استخدم إعدادات البلوتوث في التلفاز.</string>
 </resources>

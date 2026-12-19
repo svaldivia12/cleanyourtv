@@ -14,8 +14,9 @@
     <string name="pair">Σύζευξη αξεσουάρ</string>
     <string name="connected">Συνδεδεμένο</string>
     <string name="not_connected">Μη συνδεδεμένο</string>
-    <string name="working">Σε εξέλιξη…</string>
     <string name="connect">Σύνδεση</string>
+    <string name="connecting">Σύνδεση…</string>
     <string name="disconnect">Αποσύνδεση</string>
+    <string name="disconnecting">Αποσύνδεση…</string>
     <string name="refused">Το Android το απέρριψε. Χρησιμοποιήστε τις ρυθμίσεις Bluetooth της τηλεόρασης.</string>
 </resources>

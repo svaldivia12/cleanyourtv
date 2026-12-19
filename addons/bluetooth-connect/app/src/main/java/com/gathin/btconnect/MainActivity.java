@@ -25,6 +25,8 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 
 import java.util.HashSet;
+import java.util.LinkedHashMap;
+import java.util.Map;
 import java.util.Set;
 
 /**
@@ -42,9 +44,13 @@ public class MainActivity extends Activity {
 
     private final Handler main = new Handler(Looper.getMainLooper());
     private final Runnable close = this::finish;
+    /** A2DP's own answer to a connect or disconnect: the row stops saying Connecting… when it lands. */
     private final BroadcastReceiver changed = new BroadcastReceiver() {
         @Override public void onReceive(Context context, Intent intent) {
-            BluetoothDevice device = intent.getParcelableExtra(BluetoothDevice.EXTRA_DEVICE);
+            int state = intent.getIntExtra(BluetoothA2dp.EXTRA_STATE, -1);
+            // Only a final state answers the request: STATE_CONNECTING must not put Connect back on the button.
+            if (state != BluetoothProfile.STATE_CONNECTED && state != BluetoothProfile.STATE_DISCONNECTED) return;
+            BluetoothDevice device = device(intent);
             if (device != null) pending.remove(device.getAddress());
             refresh();
         }
@@ -60,8 +66,8 @@ public class MainActivity extends Activity {
     private TextView note;
     private BluetoothAdapter adapter;
     private BluetoothA2dp a2dp;
-    /** Addresses asked to change a moment ago, shown as "Working…" until the state change arrives. */
-    private final Set<String> pending = new HashSet<>();
+    /** Addresses asked to change a moment ago, and whether they were asked to connect, until A2DP answers. */
+    private final Map<String, Boolean> pending = new LinkedHashMap<>();
     private long closeMs;
     /** Android's permission prompt is up: the panel must not close itself under it, which would cancel it. */
     private boolean asking;
@@ -157,6 +163,7 @@ public class MainActivity extends Activity {
         state.setCompoundDrawablesRelativeWithIntrinsicBounds(States.icon(now), 0, 0, 0);
         state.setText(States.words(now));
         registerForAdapter(now);
+        registerForA2dp(now);
         if (now != BluetoothAdapter.STATE_ON) {
             // No A2DP to list with Bluetooth off: the panel still offers to turn it on and to pair.
             started = false;
@@ -195,6 +202,28 @@ public class MainActivity extends Activity {
         }
     }
 
+    /** A2DP's answers while the panel shows: without this the row never leaves Connecting…. The Bluetooth stack
+     *  is another app, so the receiver is exported and only that permission holder may send to it. */
+    private void registerForA2dp(int now) {
+        unregisterQuietly(changed);
+        if (now != BluetoothAdapter.STATE_ON) return;
+        IntentFilter filter = new IntentFilter(BluetoothA2dp.ACTION_CONNECTION_STATE_CHANGED);
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            registerReceiver(changed, filter, Manifest.permission.BLUETOOTH_CONNECT, null, Context.RECEIVER_EXPORTED);
+        } else if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+            registerReceiver(changed, filter, Manifest.permission.BLUETOOTH_CONNECT, null);
+        } else {
+            registerReceiver(changed, filter);
+        }
+    }
+
+    @SuppressWarnings("deprecation")
+    private static BluetoothDevice device(Intent intent) {
+        return Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
+                ? intent.getParcelableExtra(BluetoothDevice.EXTRA_DEVICE, BluetoothDevice.class)
+                : intent.getParcelableExtra(BluetoothDevice.EXTRA_DEVICE);
+    }
+
     /** Only runs after onResume has checked Nearby devices on Android 12+. */
     @SuppressLint("MissingPermission")
     private void refresh() {
@@ -204,6 +233,8 @@ public class MainActivity extends Activity {
         }
         Set<String> on = new HashSet<>();
         for (BluetoothDevice d : a2dp.getConnectedDevices()) on.add(d.getAddress());
+        // The profile's own list is the truth: an answer that never named its device still ends its request.
+        pending.entrySet().removeIf(e -> e.getValue() == on.contains(e.getKey()));
         buildRows(on);
     }
 
@@ -220,9 +251,8 @@ public class MainActivity extends Activity {
                 if (!Link.isAudio(device.getBluetoothClass())) continue;
                 String address = device.getAddress();
                 boolean connected = connectedAddresses.contains(address);
-                String deviceState = pending.contains(address) ? getString(R.string.working)
-                        : getString(connected ? R.string.connected : R.string.not_connected);
-                String actionLabel = getString(connected ? R.string.disconnect : R.string.connect);
+                String deviceState = getString(Labels.state(connected));
+                String actionLabel = getString(Labels.action(connected, pending.get(address)));
                 Row row = new Row(this, device.getName() == null ? address : device.getName(),
                         deviceState, actionLabel, () -> toggle(device, connected));
                 add(row);
@@ -247,14 +277,14 @@ public class MainActivity extends Activity {
     }
 
     private void toggle(BluetoothDevice device, boolean connected) {
-        if (a2dp == null || pending.contains(device.getAddress())) return;
+        if (a2dp == null || pending.containsKey(device.getAddress())) return;
         if (!Link.set(a2dp, device, !connected)) {
             showNote(R.string.refused);
             return;
         }
-        pending.add(device.getAddress());
+        pending.put(device.getAddress(), !connected);
         refresh();
-        // A state change normally clears it; if none arrives (a speaker that is off), stop saying Working.
+        // A state change normally clears it; if none arrives (a speaker that is off), stop saying Connecting.
         main.postDelayed(() -> {
             pending.remove(device.getAddress());
             refresh();

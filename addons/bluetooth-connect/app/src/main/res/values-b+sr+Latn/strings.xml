@@ -14,8 +14,9 @@
     <string name="pair">Upari dodatak</string>
     <string name="connected">Povezano</string>
     <string name="not_connected">Nije povezano</string>
-    <string name="working">Radim…</string>
     <string name="connect">Poveži</string>
+    <string name="connecting">Povezivanje…</string>
     <string name="disconnect">Prekini vezu</string>
+    <string name="disconnecting">Prekidanje veze…</string>
     <string name="refused">Android je odbio. Koristite Bluetooth podešavanja televizora.</string>
 </resources>

@@ -14,8 +14,9 @@
     <string name="pair">Koble til tilbehør</string>
     <string name="connected">Tilkoblet</string>
     <string name="not_connected">Ikke tilkoblet</string>
-    <string name="working">Jobber…</string>
     <string name="connect">Koble til</string>
+    <string name="connecting">Kobler til…</string>
     <string name="disconnect">Koble fra</string>
+    <string name="disconnecting">Kobler fra…</string>
     <string name="refused">Android avslo. Bruk TV-ens Bluetooth-innstillinger.</string>
 </resources>

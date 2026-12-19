@@ -14,8 +14,9 @@
     <string name="pair">Pasangkan aksesori</string>
     <string name="connected">Terhubung</string>
     <string name="not_connected">Tidak terhubung</string>
-    <string name="working">Memproses…</string>
     <string name="connect">Sambungkan</string>
+    <string name="connecting">Menyambungkan…</string>
     <string name="disconnect">Putuskan</string>
+    <string name="disconnecting">Memutuskan…</string>
     <string name="refused">Android menolak. Gunakan setelan Bluetooth TV.</string>
 </resources>

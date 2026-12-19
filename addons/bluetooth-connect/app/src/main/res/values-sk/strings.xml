@@ -14,8 +14,9 @@
     <string name="pair">Spárovať príslušenstvo</string>
     <string name="connected">Pripojené</string>
     <string name="not_connected">Nepripojené</string>
-    <string name="working">Pracujem…</string>
     <string name="connect">Pripojiť</string>
+    <string name="connecting">Pripája sa…</string>
     <string name="disconnect">Odpojiť</string>
+    <string name="disconnecting">Odpája sa…</string>
     <string name="refused">Android to odmietol. Použite nastavenia Bluetooth v televízore.</string>
 </resources>

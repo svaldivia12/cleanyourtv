@@ -14,8 +14,9 @@
     <string name="pair">Zubehör koppeln</string>
     <string name="connected">Verbunden</string>
     <string name="not_connected">Nicht verbunden</string>
-    <string name="working">Läuft…</string>
     <string name="connect">Verbinden</string>
+    <string name="connecting">Verbinden…</string>
     <string name="disconnect">Trennen</string>
+    <string name="disconnecting">Trennen…</string>
     <string name="refused">Android hat es abgelehnt. Nutze die Bluetooth-Einstellungen des Fernsehers.</string>
 </resources>

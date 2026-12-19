@@ -13,7 +13,7 @@ ordinary app.
     10|
 | Row | What it does |
 |---|---|
-| **Each paired speaker or headphones** | Shows Connected or Not connected. OK connects or disconnects it; the row says Working... until Android reports the change. A speaker that is switched off stays Not connected. |
+| **Each paired speaker or headphones** | Shows Connected or Not connected. OK connects or disconnects it; the button says Connecting... or Disconnecting... until Android reports the change. A speaker that is switched off stays Not connected. |
 | **Pair accessory** | Opens the TV's own pairing screen, where a new remote, speaker or controller is added. |
 
 The panel lists, pairs and connects devices; it does not switch the radio. Android 13 and newer refuse that to

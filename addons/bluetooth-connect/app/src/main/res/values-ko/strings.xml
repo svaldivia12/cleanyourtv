@@ -14,8 +14,9 @@
     <string name="pair">액세서리 페어링</string>
     <string name="connected">연결됨</string>
     <string name="not_connected">연결 안 됨</string>
-    <string name="working">처리 중…</string>
     <string name="connect">연결</string>
+    <string name="connecting">연결 중…</string>
     <string name="disconnect">연결 해제</string>
+    <string name="disconnecting">연결 해제 중…</string>
     <string name="refused">Android가 거부했습니다. TV의 Bluetooth 설정을 사용하세요.</string>
 </resources>

@@ -14,8 +14,9 @@
     <string name="pair">Vincular accesorio</string>
     <string name="connected">Conectado</string>
     <string name="not_connected">Sin conexión</string>
-    <string name="working">Procesando…</string>
     <string name="connect">Conectar</string>
+    <string name="connecting">Conectando…</string>
     <string name="disconnect">Desconectar</string>
+    <string name="disconnecting">Desconectando…</string>
     <string name="refused">Android lo rechazó. Usa los ajustes de Bluetooth del televisor.</string>
 </resources>

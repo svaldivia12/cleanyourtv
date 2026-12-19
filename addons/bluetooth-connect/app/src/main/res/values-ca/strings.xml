@@ -14,8 +14,9 @@
     <string name="pair">Aparella un accessori</string>
     <string name="connected">Connectat</string>
     <string name="not_connected">No connectat</string>
-    <string name="working">Treballant…</string>
     <string name="connect">Connecta</string>
+    <string name="connecting">Connectant…</string>
     <string name="disconnect">Desconnecta</string>
+    <string name="disconnecting">Desconnectant…</string>
     <string name="refused">Android ho ha rebutjat. Fes servir els ajustos de Bluetooth del televisor.</string>
 </resources>

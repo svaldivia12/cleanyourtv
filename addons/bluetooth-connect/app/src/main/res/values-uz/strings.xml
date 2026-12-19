@@ -14,8 +14,9 @@
     <string name="pair">Aksessuar ulash</string>
     <string name="connected">Ulangan</string>
     <string name="not_connected">Ulanmagan</string>
-    <string name="working">Bajarilmoqda…</string>
     <string name="connect">Ulash</string>
+    <string name="connecting">Ulanmoqda…</string>
     <string name="disconnect">Uzish</string>
+    <string name="disconnecting">Uzilmoqda…</string>
     <string name="refused">Android rad etdi. Televizor Bluetooth sozlamalaridan foydalaning.</string>
 </resources>

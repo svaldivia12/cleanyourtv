@@ -14,8 +14,9 @@
     <string name="pair">Ghép đôi phụ kiện</string>
     <string name="connected">Đã kết nối</string>
     <string name="not_connected">Chưa kết nối</string>
-    <string name="working">Đang xử lý…</string>
     <string name="connect">Kết nối</string>
+    <string name="connecting">Đang kết nối…</string>
     <string name="disconnect">Ngắt kết nối</string>
+    <string name="disconnecting">Đang ngắt kết nối…</string>
     <string name="refused">Android đã từ chối. Hãy dùng cài đặt Bluetooth của TV.</string>
 </resources>

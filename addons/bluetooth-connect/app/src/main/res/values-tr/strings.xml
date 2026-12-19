@@ -14,8 +14,9 @@
     <string name="pair">Aksesuar eşleştir</string>
     <string name="connected">Bağlı</string>
     <string name="not_connected">Bağlı değil</string>
-    <string name="working">İşleniyor…</string>
     <string name="connect">Bağlan</string>
+    <string name="connecting">Bağlanıyor…</string>
     <string name="disconnect">Bağlantıyı kes</string>
+    <string name="disconnecting">Bağlantı kesiliyor…</string>
     <string name="refused">Android reddetti. TV’nin Bluetooth ayarlarını kullanın.</string>
 </resources>

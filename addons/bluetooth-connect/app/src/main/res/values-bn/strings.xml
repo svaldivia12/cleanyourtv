@@ -14,8 +14,9 @@
     <string name="pair">অ্যাকসেসরি পেয়ার করুন</string>
     <string name="connected">কানেক্টেড</string>
     <string name="not_connected">কানেক্টেড নয়</string>
-    <string name="working">কাজ চলছে…</string>
     <string name="connect">কানেক্ট</string>
+    <string name="connecting">কানেক্ট হচ্ছে…</string>
     <string name="disconnect">ডিসকানেক্ট</string>
+    <string name="disconnecting">ডিসকানেক্ট হচ্ছে…</string>
     <string name="refused">Android অনুমতি দেয়নি। টিভির ব্লুটুথ সেটিংস ব্যবহার করুন।</string>
 </resources>

@@ -14,8 +14,9 @@
     <string name="pair">จับคู่อุปกรณ์เสริม</string>
     <string name="connected">เชื่อมต่อแล้ว</string>
     <string name="not_connected">ยังไม่เชื่อมต่อ</string>
-    <string name="working">กำลังทำงาน…</string>
     <string name="connect">เชื่อมต่อ</string>
+    <string name="connecting">กำลังเชื่อมต่อ…</string>
     <string name="disconnect">ตัดการเชื่อมต่อ</string>
+    <string name="disconnecting">กำลังตัดการเชื่อมต่อ…</string>
     <string name="refused">Android ปฏิเสธ โปรดใช้การตั้งค่าบลูทูธของทีวี</string>
 </resources>

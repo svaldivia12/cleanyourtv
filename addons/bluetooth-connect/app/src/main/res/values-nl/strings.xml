@@ -14,8 +14,9 @@
     <string name="pair">Accessoire koppelen</string>
     <string name="connected">Verbonden</string>
     <string name="not_connected">Niet verbonden</string>
-    <string name="working">Bezig…</string>
     <string name="connect">Verbinden</string>
+    <string name="connecting">Verbinden…</string>
     <string name="disconnect">Verbreken</string>
+    <string name="disconnecting">Verbreken…</string>
     <string name="refused">Android weigerde. Gebruik de Bluetooth-instellingen van de tv.</string>
 </resources>

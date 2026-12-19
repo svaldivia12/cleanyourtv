@@ -14,8 +14,9 @@
     <string name="pair">זיווג אביזר</string>
     <string name="connected">מחובר</string>
     <string name="not_connected">לא מחובר</string>
-    <string name="working">פועל…</string>
     <string name="connect">התחברות</string>
+    <string name="connecting">מתחבר…</string>
     <string name="disconnect">ניתוק</string>
+    <string name="disconnecting">מנתק…</string>
     <string name="refused">Android סירב. השתמשו בהגדרות ה-Bluetooth של הטלוויזיה.</string>
 </resources>

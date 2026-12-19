@@ -14,8 +14,9 @@
     <string name="pair">Сопрячь аксессуар</string>
     <string name="connected">Подключено</string>
     <string name="not_connected">Не подключено</string>
-    <string name="working">Выполняется…</string>
     <string name="connect">Подключить</string>
+    <string name="connecting">Подключение…</string>
     <string name="disconnect">Отключить</string>
+    <string name="disconnecting">Отключение…</string>
     <string name="refused">Android отказал. Используйте настройки Bluetooth телевизора.</string>
 </resources>

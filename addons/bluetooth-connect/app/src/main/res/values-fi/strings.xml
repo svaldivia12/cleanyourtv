@@ -14,8 +14,9 @@
     <string name="pair">Liitä lisälaite</string>
     <string name="connected">Yhdistetty</string>
     <string name="not_connected">Ei yhdistetty</string>
-    <string name="working">Käsitellään…</string>
     <string name="connect">Yhdistä</string>
+    <string name="connecting">Yhdistetään…</string>
     <string name="disconnect">Katkaise yhteys</string>
+    <string name="disconnecting">Katkaistaan yhteyttä…</string>
     <string name="refused">Android kieltäytyi. Käytä television Bluetooth-asetuksia.</string>
 </resources>

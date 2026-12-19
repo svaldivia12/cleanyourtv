@@ -14,8 +14,9 @@
     <string name="pair">Par tilbehør</string>
     <string name="connected">Tilsluttet</string>
     <string name="not_connected">Ikke tilsluttet</string>
-    <string name="working">Arbejder…</string>
     <string name="connect">Tilslut</string>
+    <string name="connecting">Tilslutter…</string>
     <string name="disconnect">Afbryd</string>
+    <string name="disconnecting">Afbryder…</string>
     <string name="refused">Android afviste det. Brug TV\'ets Bluetooth-indstillinger.</string>
 </resources>

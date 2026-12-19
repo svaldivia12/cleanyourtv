@@ -14,8 +14,9 @@
     <string name="pair">Para tillbehör</string>
     <string name="connected">Ansluten</string>
     <string name="not_connected">Inte ansluten</string>
-    <string name="working">Arbetar…</string>
     <string name="connect">Anslut</string>
+    <string name="connecting">Ansluter…</string>
     <string name="disconnect">Koppla från</string>
+    <string name="disconnecting">Kopplar från…</string>
     <string name="refused">Android nekade. Använd TV:ns Bluetooth-inställningar.</string>
 </resources>

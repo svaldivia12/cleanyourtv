@@ -14,8 +14,9 @@
     <string name="turn_on_hint">Ative o Bluetooth nas definições do televisor para ver as colunas emparelhadas.</string>
     <string name="pair">Emparelhar acessório</string>
     <string name="not_connected">Não ligado</string>
-    <string name="working">A processar…</string>
     <string name="connect">Ligar</string>
+    <string name="connecting">A ligar…</string>
     <string name="disconnect">Desligar</string>
+    <string name="disconnecting">A desligar…</string>
     <string name="refused">O Android recusou. Utilize as definições de Bluetooth do televisor.</string>
 </resources>

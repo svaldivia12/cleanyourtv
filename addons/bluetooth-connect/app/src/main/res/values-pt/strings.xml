@@ -14,8 +14,9 @@
     <string name="pair">Parear acessório</string>
     <string name="connected">Conectado</string>
     <string name="not_connected">Não conectado</string>
-    <string name="working">Processando…</string>
     <string name="connect">Conectar</string>
+    <string name="connecting">Conectando…</string>
     <string name="disconnect">Desconectar</string>
+    <string name="disconnecting">Desconectando…</string>
     <string name="refused">O Android recusou. Use os ajustes de Bluetooth da TV.</string>
 </resources>

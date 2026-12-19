@@ -14,8 +14,9 @@
     <string name="pair">Appairer un accessoire</string>
     <string name="connected">Connecté</string>
     <string name="not_connected">Non connecté</string>
-    <string name="working">En cours…</string>
     <string name="connect">Connecter</string>
+    <string name="connecting">Connexion…</string>
     <string name="disconnect">Déconnecter</string>
+    <string name="disconnecting">Déconnexion…</string>
     <string name="refused">Android a refusé. Utilisez les réglages Bluetooth de la TV.</string>
 </resources>

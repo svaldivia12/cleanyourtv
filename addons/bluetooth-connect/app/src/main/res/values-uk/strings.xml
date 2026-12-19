@@ -14,8 +14,9 @@
     <string name="pair">Спарати аксесуар</string>
     <string name="connected">Під’єднано</string>
     <string name="not_connected">Не під’єднано</string>
-    <string name="working">Виконується…</string>
     <string name="connect">Під’єднати</string>
+    <string name="connecting">Під’єднання…</string>
     <string name="disconnect">Від’єднати</string>
+    <string name="disconnecting">Від’єднання…</string>
     <string name="refused">Android відмовив. Скористайтеся налаштуваннями Bluetooth телевізора.</string>
 </resources>

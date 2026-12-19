@@ -14,8 +14,9 @@
     <string name="pair">Venceyar accesoriu</string>
     <string name="connected">Coneutáu</string>
     <string name="not_connected">Nun ta coneutáu</string>
-    <string name="working">Trabayando…</string>
     <string name="connect">Coneutar</string>
+    <string name="connecting">Coneutando…</string>
     <string name="disconnect">Desconeutar</string>
+    <string name="disconnecting">Desconeutando…</string>
     <string name="refused">Android refugólo. Usa los axustes de Bluetooth de la TV.</string>
 </resources>

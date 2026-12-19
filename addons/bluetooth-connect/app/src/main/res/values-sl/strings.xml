@@ -14,8 +14,9 @@
     <string name="pair">Seznani dodatno opremo</string>
     <string name="connected">Povezano</string>
     <string name="not_connected">Ni povezano</string>
-    <string name="working">Obdelujem…</string>
     <string name="connect">Poveži</string>
+    <string name="connecting">Povezovanje…</string>
     <string name="disconnect">Prekini</string>
+    <string name="disconnecting">Prekinjanje…</string>
     <string name="refused">Android je zavrnil. Uporabite nastavitve Bluetooth v televizorju.</string>
 </resources>

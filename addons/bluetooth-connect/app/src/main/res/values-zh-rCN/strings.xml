@@ -14,8 +14,9 @@
     <string name="pair">配对配件</string>
     <string name="connected">已连接</string>
     <string name="not_connected">未连接</string>
-    <string name="working">正在处理…</string>
     <string name="connect">连接</string>
+    <string name="connecting">正在连接…</string>
     <string name="disconnect">断开连接</string>
+    <string name="disconnecting">正在断开…</string>
     <string name="refused">Android 拒绝了请求。请使用电视的蓝牙设置。</string>
 </resources>
