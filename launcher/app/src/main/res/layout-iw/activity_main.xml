@@ -232,7 +232,7 @@
                         android:includeFontPadding="false"
                         android:visibility="gone" />
 
-                    <TextClock
+                    <com.gathin.tvhome.HomeDateClock
                         android:id="@+id/date"
                         android:gravity="right"
                         android:layout_width="wrap_content"
