@@ -1,4 +1,5 @@
 {
+  "dock_row": true,
   "dock_apps": ["com.netflix.ninja", "com.hulu.livingroomplus", "com.wbd.stream", "com.apple.atve.androidtv.appletv"],
   "columns": 4,
   "live_tv_package": "com.tcl.tv",

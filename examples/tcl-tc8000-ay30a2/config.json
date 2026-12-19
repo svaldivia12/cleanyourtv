@@ -1,4 +1,5 @@
 {
+  "dock_row": true,
   "stock_home_redirect": "com.tcl.cyberui",
   "source_panel_service": "com.tcl.settings/.ShowWindowService",
   "source_panel_action": "com.tcl.insrc.SHOW_WINDOW"

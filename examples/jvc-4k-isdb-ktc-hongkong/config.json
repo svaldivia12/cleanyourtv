@@ -1,4 +1,5 @@
 {
+  "dock_row": true,
   "stock_home_redirect": "com.google.android.apps.tv.launcherx",
   "key_filter": false,
   "power_on_home": false,

@@ -12,6 +12,7 @@
   "wallpaper": false,
   "sky_intensity": 0,
   "show_greeting": false,
+  "dock_row": true,
   "dock_title": false,
   "dock_band": false,
   "ambient_glow": false,

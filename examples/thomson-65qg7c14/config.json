@@ -1,4 +1,5 @@
 {
+  "dock_row": true,
   "hidden_apps": ["com.realtek.tv"],
   "live_tv_package": "com.realtek.tv",
   "settings_key_keycodes": [83],

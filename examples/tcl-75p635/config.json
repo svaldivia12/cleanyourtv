@@ -1,4 +1,5 @@
 {
+  "dock_row": true,
   "live_tv_package": "com.tcl.tv",
   "hidden_apps": ["com.tcl.tv"]
 }

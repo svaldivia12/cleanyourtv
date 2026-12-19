@@ -1,4 +1,5 @@
 {
+  "dock_row": true,
   "input_action": "com.xiaomi.mitv.tvplayer.EXTSRC_PLAY",
   "input_sources": [
     "HW5=23",

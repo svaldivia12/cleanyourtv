@@ -11,6 +11,7 @@
   "cinematic_home": true,
   "cinematic_art": 40,
   "cinematic_scrim": 70,
+  "dock_row": true,
   "dock_glass": true,
   "dock_opacity": 70,
   "dock_even_padding": true,

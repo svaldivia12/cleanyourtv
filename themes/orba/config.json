@@ -6,6 +6,7 @@
   "wallpaper_true_color": true,
   "columns": 5,
   "rows_below_dock": 1,
+  "dock_row": true,
   "dock_band": false,
   "dock_title": false,
   "show_greeting": false,

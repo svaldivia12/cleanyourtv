@@ -6,6 +6,7 @@
   "wallpaper_captions": true,
   "wallpaper_dim": 0,
   "rows_below_dock": 0,
+  "dock_row": true,
   "dock_title": false,
   "dock_glass": true,
   "dock_opacity": 45,

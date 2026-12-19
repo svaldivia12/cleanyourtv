@@ -6,6 +6,7 @@
   "wallpaper_order": "sequential",
   "wallpaper_captions": true,
   "icon_only_buttons": true,
+  "dock_row": true,
   "dock_glass": true,
   "dock_opacity": 50,
   "dock_even_padding": true,

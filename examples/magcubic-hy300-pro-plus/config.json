@@ -1,4 +1,5 @@
 {
+  "dock_row": true,
   "source_panel_service": "com.softwinner.awsource/com.softwinner.awsource.MainActivity",
   "live_tv_package": ""
 }

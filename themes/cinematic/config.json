@@ -20,6 +20,7 @@
   "wallpaper_true_color": true,
   "home_idle_clock_minutes": 2,
   "cinematic_home": false,
+  "dock_row": true,
   "dock_title": false,
   "dock_glass": true,
   "dock_opacity": 65,

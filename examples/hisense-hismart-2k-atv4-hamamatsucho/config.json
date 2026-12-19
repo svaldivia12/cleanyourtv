@@ -1,4 +1,5 @@
 {
+  "dock_row": true,
   "live_tv_package": "com.mediatek.wwtv.tvcenter",
   "hidden_apps": [],
   "dock_apps": [

@@ -1,5 +1,6 @@
 {
   "background_color": "#000000",
+  "dock_row": true,
   "dock_glass": false,
   "dock_band": false,
   "glass_style": "rim",

@@ -1,6 +1,7 @@
 {
   "columns": 6,
   "rows_below_dock": 1,
+  "dock_row": true,
   "background_color": "#000000",
   "wallpaper": false
 }

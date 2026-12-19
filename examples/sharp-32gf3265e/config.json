@@ -1,4 +1,5 @@
 {
+  "dock_row": true,
   "dock_apps": ["com.netflix.ninja", "org.smarttube.stable", "com.stremio.one", "org.jellyfin.androidtv"],
   "rows_below_dock": 2,
   "dock_glass": true,

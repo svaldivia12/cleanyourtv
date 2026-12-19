@@ -1,4 +1,5 @@
 {
+  "dock_row": true,
   "dock_apps": ["com.netflix.ninja", "au.net.abc.iview", "com.plexapp.android", "com.amazon.amazonvideo.livingroom"],
   "columns": 4,
   "live_tv_package": "com.tcl.tv",

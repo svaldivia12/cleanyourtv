@@ -8,6 +8,7 @@
   "wallpaper_order": "sequential",
   "wallpaper_captions": false,
   "wallpaper_dim": 12,
+  "dock_row": true,
   "dock_glass": true,
   "dock_opacity": 40,
   "dock_even_padding": true,

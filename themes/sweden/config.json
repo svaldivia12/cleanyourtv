@@ -15,6 +15,7 @@
   "wallpaper_order": "sequential",
   "wallpaper_captions": true,
   "cinematic_home": false,
+  "dock_row": true,
   "dock_title": false,
   "dock_glass": true,
   "dock_opacity": 50,

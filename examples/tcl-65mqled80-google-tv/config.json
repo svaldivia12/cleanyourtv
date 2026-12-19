@@ -1,4 +1,5 @@
 {
+  "dock_row": true,
   "dock_apps": ["com.google.android.youtube.tv", "com.netflix.ninja", "com.wbd.stream", "com.amazon.amazonvideo.livingroom", "com.disney.disneyplus"],
   "columns": 5,
   "dock_glass": true,

@@ -3,5 +3,6 @@
   "festival_until": "2026-10-21",
   "accent_color": "#FFB23C",
   "background_color": "#120809",
-  "wallpaper": true
+  "wallpaper": true,
+  "dock_row": true
 }

@@ -5,6 +5,7 @@
   "wallpaper_order": "shuffle",
   "wallpaper_captions": true,
   "rows_below_dock": 0,
+  "dock_row": true,
   "dock_title": true,
   "dock_glass": true,
   "dock_opacity": 50,

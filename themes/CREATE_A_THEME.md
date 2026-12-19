@@ -92,7 +92,7 @@ single picture, set it to 0 and use `wallpaper.jpg`.
 TV_HOST=<tv ip> tools/theme.sh themes/<name>
 ```
 
-Take a screenshot with the focus on the dock, then look at it:
+Take a screenshot with the focus on a tile, then look at it:
 
 ```bash
 TV_HOST=<tv ip> tools/tv.py --screenshot shots/<name>.png
@@ -103,8 +103,8 @@ Fix what looks wrong (contrast, cropping, spacing) before moving on.
 ## 5. Save the screenshot
 
 Copy the screenshot to `themes/<name>/screenshot.jpg`, 1280x720 (16:9), under 300 KB. It is
-required: a theme without it fails the tests. The focus should be on the dock so the highlight and
-the name show.
+required: a theme without it fails the tests. Focus a tile so the highlight and the name show: with
+`"dock_row": true` in the theme, focus the dock, since the dock band is off by default.
 
 ## 6. Add the row
 

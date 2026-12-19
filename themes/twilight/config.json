@@ -5,6 +5,7 @@
   "wallpaper_captions": true,
   "wallpaper_dim": 30,
   "ambient_glow": false,
+  "dock_row": true,
   "dock_glass": true,
   "dock_opacity": 60
 }

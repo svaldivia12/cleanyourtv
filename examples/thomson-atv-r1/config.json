@@ -1,4 +1,5 @@
 {
+  "dock_row": true,
   "columns": 4,
   "dock_apps": [
     "com.google.android.youtube.tv",

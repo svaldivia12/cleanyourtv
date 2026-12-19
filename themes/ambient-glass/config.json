@@ -9,6 +9,7 @@
   "columns": 5,
   "rows_below_dock": 0,
   "single_row": false,
+  "dock_row": true,
   "background_color": "#05070C",
   "wallpaper": true,
   "wallpaper_captions": true,

@@ -8,6 +8,7 @@
   },
   "wallpaper_captions": true,
   "wallpaper_dim": 15,
+  "dock_row": true,
   "dock_opacity": 70,
   "dock_title": false,
   "ambient_glow": false,

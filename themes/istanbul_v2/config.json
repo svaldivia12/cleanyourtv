@@ -2,6 +2,7 @@
   "background_color": "#000000",
   "dock_glass": false,
   "dock_band": false,
+  "dock_row": true,
   "glass_style": "rim",
   "dock_title": false,
   "columns": 6,

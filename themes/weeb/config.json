@@ -9,6 +9,7 @@
   "wallpaper_true_color": true,
   "wallpaper_dim": 0,
   "cinematic_home": false,
+  "dock_row": true,
   "dock_title": false,
   "dock_glass": true,
   "dock_opacity": 30,
